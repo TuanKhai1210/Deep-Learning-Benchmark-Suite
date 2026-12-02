@@ -1,0 +1,428 @@
+\documentclass[final]{hcmut-report}
+\usepackage{fontspec}
+\usepackage{tabularx,microtype,xurl,amsmath}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setstretch{1.08}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\headheight}{44.3pt}
+\setlength{\emergencystretch}{2em}
+\setcounter{tocdepth}{1}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newfontface\VietnameseNames{lmroman12-regular.otf}
+\newcommand{\vn}[1]{{\VietnameseNames #1}}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\source}[2]{\href{#1}{#2}}
+\newcommand{\stage}[1]{\fcolorbox{blue!35!black}{blue!4}{\strut #1}}
+\deptname{Faculty of Computer Science and Engineering}
+\coursename{Deep Learning and Its Applications (CO3133)}
+\reporttype{Assignment 3 M3 Final Report}
+\title{Product Type Classification with Amazon Berkeley Objects}
+\advisor{Dr. Le Thanh Sach}
+\groupname{Tiki-taka}
+\logofile{hcmut.png}
+\hypersetup{pdftitle={Tiki-taka Assignment 3 M3 Final Report},pdfauthor={Tiki-taka}}
+
+\input{assets/table-data}
+
+\begin{document}
+\hypersetup{pageanchor=false}
+\thispagestyle{empty}
+\begin{center}
+{\bfseries\fontsize{14}{17}\selectfont
+VIETNAM NATIONAL UNIVERSITY, HO CHI MINH CITY\par
+HO CHI MINH CITY UNIVERSITY OF TECHNOLOGY\par
+FACULTY OF COMPUTER SCIENCE AND ENGINEERING\par}
+\vspace{0.9cm}
+\includegraphics[width=3cm]{hcmut.png}\par
+\vspace{0.7cm}
+{\bfseries\fontsize{17}{21}\selectfont DEEP LEARNING AND ITS APPLICATIONS\par}
+{\bfseries CO3133 -- SEMESTER 261\par}
+\vspace{0.7cm}
+{\bfseries\fontsize{16}{20}\selectfont ASSIGNMENT 3 MULTIMODAL LEARNING\par}
+\vspace{0.45cm}
+{\bfseries\fontsize{21}{25}\selectfont Product Type Classification\par with Amazon Berkeley Objects\par}
+\vspace{0.65cm}
+\begin{tabular}{rl}
+\textbf{Class} & CC01\\
+\textbf{Instructor} & \vn{Lê Thành Sách}\\
+\textbf{Group} & Tiki-taka\\
+\textbf{Milestone} & M3 Final Report
+\end{tabular}\par
+\vspace{0.65cm}
+\begin{tabular}{clc}
+\toprule
+\textbf{No.} & \textbf{Group member} & \textbf{Student ID}\\ \midrule
+1 & \vn{Nguyễn Hạo Thiên} & 2453194\\
+2 & \vn{Nguyễn Anh Khoa} & 2452539\\
+3 & \vn{Tạ Tuấn Khải} & 2452515\\
+\bottomrule
+\end{tabular}\par
+\vfill
+{\bfseries Ho Chi Minh City, 23 November 2026}
+\end{center}
+
+\clearpage
+\pagenumbering{roman}
+\hypersetup{pageanchor=true}
+\section*{Abstract}
+We classify ten catalog product types from a product photograph and its English listing title. The benchmark uses 7,216 aligned pairs from Amazon Berkeley Objects (ABO) with product groups kept within individual splits.
+
+On 1,081 held-out listings, concatenation improved mean macro-F1 by 3.69 percentage points over the strongest single-modality baseline. Adding an elementwise product reached 95.21\% macro-F1 across three seeds, 0.83 points above concatenation.
+
+The product feature also improved mean macro-F1 by 1.01 points over a head of the same size using an elementwise mean. Per-class scores and matched examples show that fusion repairs some conflicts and introduces others, particularly around furniture categories.
+
+\tableofcontents
+\vfill
+{\small\textbf{Evidence.} Benchmark \code{abo-v1-main}. Cohort and frozen caches verified 21 November 2026. Collected runs, held-out results and analysis verified 22 November 2026. Dataset EDA checked against the frozen inputs on 23 November 2026.}
+
+\clearpage
+\pagenumbering{arabic}
+\fontsize{12}{14.4}\selectfont
+\section{Problem and data}
+\subsection{Task and research questions}
+A catalog classifier can use product shape and packaging from a photo, alongside function, material and model descriptors from the listing title. The cues can conflict when a title describes an accessory or when a single image is reused for several variants. We predict one ten-class label \(y\) from an image--title pair \((I,T)\) belonging to the same Amazon.com listing. One listing is the prediction unit, and the catalog product type provides its label.
+
+We test whether a shared photo and title improve product classification over the strongest single input. We also test whether explicitly multiplying projected features improves a simple concatenation head, and whether any gain persists against an equal-size mean-fusion control.
+
+\subsection{Source, alignment and review}
+ABO is a catalog dataset released by Amazon and UC Berkeley~[1,2]. We used the release's listing TAR and small-image index, both pinned by SHA-256 in the pipeline, and JPEG catalog images with a maximum dimension of 256 pixels. The dataset distribution page identifies the current release as CC BY 4.0. This assignment uses catalog photos and metadata. It does not use the 3D assets or adopt the benchmark splits in the ABO paper.
+
+We selected Amazon.com records with a nonempty \code{en_US} title, one of the ten catalog types in Table~\ref{tab:split}, and a primary image ID that resolves in the small-image index. We carried the listing ID, image ID, original title, catalog label and product-group ID into the manifest. Joining the modalities through the same listing ensures that an image is paired with its own title.
+
+The metadata pass yielded 7,221 candidates. The audit decoded images, checked a deterministic sample of up to ten pairs per class and queued potential conflicts from exact pixels, nearby difference hashes, brand and model matches, and title stems. The review combined case inspection with explicit grouping rules. Equal decoded images and confirmed variants were grouped while incompatible catalog labels and clearly distinct products were kept apart. A neutral decision kept both listings without imposing a pairwise link or separation. This allowed an uncertain near-image match to stay in the cohort while leaving the product identity unresolved.
+
+\input{eda}
+
+\clearpage
+\section{Methodology}
+\subsection{Pipeline overview}
+A full encoder batch has 32 aligned listings. The image tensor is \([32,3,224,224]\), and the token IDs and attention masks are \([32,L]\) with \(L\leq64\). Training reads up to 128 paired feature rows and their integer class labels per batch using the manifest IDs.
+
+\begin{figure}[H]
+\centering
+\small
+\stage{Listing ID, image, title and label}
+\(\longrightarrow\)
+\stage{Group split and input preparation}\\[0.65em]
+\stage{Frozen ResNet-18 / frozen DistilBERT}
+\(\longrightarrow\)
+\stage{Aligned feature caches}\\[0.65em]
+\stage{Projection and fusion}
+\(\longrightarrow\)
+\stage{Head logits and cross-entropy}
+\(\longrightarrow\)
+\stage{Validation and test}
+\caption{Two encoders produce feature rows indexed by listing ID. Head training uses cross-entropy, validation selects checkpoints, and the locked suite supplies the held-out predictions.}
+\end{figure}
+
+\subsection{Image modality}
+The image branch corrects EXIF orientation, converts the photo to RGB and applies the resize, center crop and normalization supplied with the torchvision ImageNet-1K V1 weights. ResNet-18 runs in evaluation mode with its classification layer removed, producing a 512-dimensional frozen feature for each listing~[3]. The benchmark uses no stochastic image augmentation.
+
+\subsubsection{Image input and representation EDA}
+Table~\ref{tab:mod-image} uses the crop-area estimate from Section~\ref{sec:eda} and the original image cache~[9]. It compares how much of the resized frame is retained and the Euclidean norm of the resulting feature vector. A low-area flag means the crop retains less than half of the resized frame.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Image-only EDA by split. Norm is the median \(\ell_2\) feature norm with interquartile range in brackets.}
+\label{tab:mod-image}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Split & Median area retained & Low-area images & Feature norm [Q1, Q3]\\ \midrule
+Train & 72.1\% & 1,244 (24.6\%) & 26.75 [24.24, 29.44]\\
+Validation & 73.9\% & 257 (23.7\%) & 26.58 [23.67, 29.35]\\
+Test & 70.9\% & 256 (23.7\%) & 26.49 [23.93, 29.27]\\
+All splits & 72.4\% & 1,757 (24.3\%) & 26.70 [24.11, 29.41]\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The 256 low-area test images provide cases for checking whether the item survives cropping. Median image-feature norms range from 26.49 to 26.75 across splits.
+
+
+\clearpage
+\subsection{Title modality}
+\label{sec:preprocess}
+The title branch normalizes Unicode to NFKC and collapses whitespace. It replaces matches to the common lexicon of class names with \code{[MASK]}, regardless of the listing's true label. The benchmark uses no optional extra phrases. DistilBERT Base Uncased is frozen at revision \code{12040accade4e8a0f71eabdb258fecc2e7e948be} using Hugging Face Transformers 4.57.6. The branch takes the 768-dimensional first-token state as its feature~[4]. The tokenizer uses dynamic batch padding and a 64-token cap.
+
+\subsubsection{Title input and representation EDA}
+We ran the pinned tokenizer on the normalized, masked titles before truncation or padding, with special tokens included~[9]. Table~\ref{tab:mod-title} measures subword sequence lengths under the benchmark's tokenizer.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Title-only EDA by split. P95 is the upper empirical 95th percentile of unpadded sequence length.}
+\label{tab:mod-title}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Split & Median tokens & P95 & Max. tokens & Above 64 & Median feature norm\\ \midrule
+Train & 22 & 31 & 53 & 0 & 11.97\\
+Validation & 21 & 32 & 46 & 0 & 11.99\\
+Test & 21 & 31 & 45 & 0 & 11.99\\
+All splits & 22 & 31 & 53 & 0 & 11.98\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The longest sequence has 53 tokens, so all 7,216 masked titles fit within the 64-token limit. Masking changes what some terms convey even when their token sequences fit under the cap.
+
+
+\subsection{Paired modalities and fusion}
+\subsubsection{Alignment and joint input EDA}
+The two caches each contain one finite, nonzero feature vector for every one of the 7,216 manifest IDs, in the same order~[9]. This gives 5,052 training, 1,083 validation and 1,081 test pairs with both modalities available. Each fusion condition uses these same pairs and the catalog label as its target.
+
+Table~\ref{tab:mod-paired} crosses the image low-area flag with whether the title's class-name mask changed at least one phrase. The columns are disjoint and sum to the paired membership in each split. For example, an image crop can remove a large part of the frame while the title still retains its original words.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Paired input EDA. Low area means less than 50\% estimated frame retention. Mask means the title changed under the fixed rule.}
+\label{tab:mod-paired}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Split & Neither flag & Low area only & Mask only & Both flags\\ \midrule
+Train & 1,686 & 1,001 & 2,122 & 243\\
+Validation & 385 & 205 & 441 & 52\\
+Test & 398 & 204 & 427 & 52\\
+All splits & 2,469 & 1,410 & 2,990 & 347\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Both flags occur in 52 test listings (4.8\%). The combination varies by class. Among all SOFA listings, 200 of 728 have both flags. In GROCERY, 975 of 1,794 trigger the low-area flag, while only 1 title changes under the mask. These flags describe the observed inputs. The benchmark results assess prediction performance separately.
+
+\subsubsection{Fusion heads and objective}
+For each input modality, we learn a linear projection and ReLU activation. Let \(u=\operatorname{ReLU}(W_i f_i+b_i)\) and \(v=\operatorname{ReLU}(W_t f_t+b_t)\), with \(u,v\in\mathbb{R}^{128}\). We compare the intermediate representations below. Every representation feeds a 128-wide ReLU hidden layer and a ten-logit output layer.
+
+\begin{table}[H]
+\centering
+\caption{Fusion inputs at the head interface.}
+\begin{tabularx}{\linewidth}{@{}p{.24\linewidth}p{.23\linewidth}Y@{}}
+\toprule
+Condition & Input to the head & Design role\\ \midrule
+Image-only & \(u\) & Measures discriminative signal in the photograph.\\
+Title-only & \(v\) & Measures signal in the masked title.\\
+Concat & \([u;v]\) & Combines the two representations directly.\\
+Product & \([u;v;u\odot v]\) & Adds a coordinate-wise interaction term.\\
+Mean ablation & \([u;v;(u+v)/2]\) & Uses the same head width with an additive feature.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The product can emphasize coordinates that activate in both projected branches. The projections are learned jointly with the head, so the coordinates have no assigned semantic meaning. Mean fusion preserves the same input size and parameter count. This makes the product--mean comparison more informative about the interaction than the product--concat comparison alone.
+
+We minimize unweighted multiclass cross-entropy \(-\log p_\theta(y\mid I,T)\) over each training batch. The unimodal versions apply the same objective to one input. There are no auxiliary per-branch losses. A multimodal head requires both feature rows. The unimodal heads can be used as separate fallbacks when the corresponding modality is present, but this benchmark did not evaluate deployment with missing inputs.
+
+\subsection{Training and evaluation protocol}
+Each run uses AdamW, a learning rate of \(10^{-3}\), batch size 128, and eight epochs. There is no learning-rate scheduler or early stopping. Runs use the same 128-dimensional projection, split, encoder settings, loss and optimizer budget. Each model is trained once with each seed in \(\{69420,67,69\}\). The checkpoint with highest validation macro-F1 is retained, with ties favoring the earlier epoch. The suite fixes these checkpoints before held-out scoring.
+
+Macro-F1 is the arithmetic mean of the ten class F1 scores. Each class F1 is the harmonic mean of precision and recall. Accuracy is the fraction of test listings correctly classified. We report the mean and sample standard deviation across the three seeds. All reported seed comparisons hold the test membership fixed.
+
+\subsection{Hypotheses and interpretation rules}
+\begin{table}[H]
+\centering
+\small
+\caption{Predefined model comparisons and their interpretation. Positive paired macro-F1 differences favor the first system listed.}
+\begin{tabularx}{\linewidth}{@{}p{.24\linewidth}YY@{}}
+\toprule
+Comparison & Hypothesis and changed factor & Fixed factors and interpretation\\ \midrule
+Concat vs.\ best unimodal & Adding the other modality improves recognition. Concat has both inputs. & Shared split, seeds, encoder policies, optimization, and checkpoint rule. Select the reference using validation macro-F1.\\
+Product vs.\ concat & The explicit interaction improves simple fusion. The product also makes the head wider. & Same two inputs and protocol. A gain measures the combined design change.\\
+Product vs.\ mean ablation & The interaction is useful beyond an extra feature block. Only the block operation changes. & Same two inputs, head width, parameter count and protocol. A gain favors the multiplicative block within this setup.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Benchmark results}
+\subsection{Aggregate and paired comparisons}
+Table~\ref{tab:main} shows the three-seed scores. Image-only is the validation-selected unimodal reference with 91.39\% mean validation macro-F1, compared with 86.85\% for title-only. Every fusion head outperformed both unimodal baselines in mean test macro-F1.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Validation and held-out test results in percent. Entries show mean \(\pm\) sample standard deviation across three seeds.}
+\label{tab:main}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model & Validation macro-F1 & Test macro-F1 & Test accuracy\\ \midrule
+\ABOMainRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\small
+\caption{Matched test macro-F1 differences in percentage points.}
+\label{tab:deltas}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Pair & 69420 & 67 & 69 & Mean & SD\\ \midrule
+\ABODeltaRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+Concat improved by 3.69 points over image-only on average (Table~\ref{tab:deltas}). Product improved by 0.83 points over concat and 1.01 points over mean ablation, with positive differences for each seed in both comparisons. The product--concat gain ranged from 0.08 points at seed 67 to about 1.21 at seed 69420. The matched differences describe sensitivity to initialization and data order on this fixed cohort.
+
+\subsection{Learning behavior and checkpoint selection}
+Figure~\ref{fig:curve} shows the recorded validation macro-F1 per epoch for each model and seed. Table~\ref{tab:seeds} pairs the held-out score with the selected validation epoch. The product head selected epoch 5 for seed 69420, epoch 8 for seed 67, and epoch 7 for seed 69. The spread supports using a validation criterion in place of a common final-epoch checkpoint.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{assets/validation_curves.png}
+\caption{Validation macro-F1 by epoch. All five models use the same eight-epoch budget.}
+\label{fig:curve}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\small
+\caption{Test macro-F1 (\%) and the checkpoint epoch selected on validation, in parentheses.}
+\label{tab:seeds}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model & 69420 & 67 & 69\\ \midrule
+\ABOSeedRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Per-class performance}
+Table~\ref{tab:class} gives the mean class F1 rather than pooling individual examples across seeds. LAMP shows the largest observed improvement of product over concat, from 95.79 to 97.89. SOFA declines from 87.25 to 86.14 despite the aggregate gain, and either catalog seating geometry or ambiguous product descriptions can be relevant in individual failures.
+
+\begin{table}[H]
+\centering
+\scriptsize
+\caption{Test support and per-class F1 (\%) across all three seeds.}
+\label{tab:class}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Class & Support & Image & Title & Concat & Product & Mean\\ \midrule
+\ABOClassRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Modality support, conflict and errors}
+\subsection{Patterns across all held-out predictions}
+Table~\ref{tab:agreement} conditions on the correctness of the two unimodal predictions. There are 3,243 seed--listing observations because the same 1,081 listings appear under three model seeds. This table describes model behavior on that benchmark and should be read with the qualitative cases alongside it.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Correct multimodal predictions by unimodal agreement category. Raw counts pool the three seeds on the fixed test set.}
+\label{tab:agreement}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Unimodal category & Observations & Concat correct & Product correct\\ \midrule
+\ABOAgreementRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+When only the title branch was correct, product classified 124 of 171 observations correctly while concat classified 106. Product also recovered 255 of 273 cases when only the image branch was correct, compared with 253 for concat. This pattern is consistent with useful cues from both modalities. It cannot identify which input drove a particular fusion prediction.
+
+Compared with concat, product corrected 22 and introduced 12 errors at seed 69420, corrected 12 and introduced 15 at seed 67, and corrected 22 and introduced 12 at seed 69. Seed 67 therefore has a net accuracy loss of three listings while its macro-F1 rises by 0.08 points. The measures weight classes differently. The seed-averaged confusion matrices below show where errors concentrate across classes. In particular, the catalog categories CHAIR, SOFA and STOOL\_SEATING share seating geometry and remain difficult even when both modalities are available.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.88\linewidth]{assets/test_confusions.png}
+\caption{Confusion matrices averaged across seeds after normalization by the true class. A common color scale makes the remaining errors in furniture classes visible.}
+\end{figure}
+
+\subsection{Four matched cases at seed 69420}
+All four cases are held out. They were selected from verified product--concat prediction changes to illustrate specific outcomes. Each title description is abbreviated, and the label is the ABO catalog type.
+
+\newcommand{\caseblock}[4]{%
+\begin{minipage}[c]{.20\linewidth}\centering\includegraphics[width=.94\linewidth,height=25mm,keepaspectratio]{assets/#1.jpg}\end{minipage}\hfill
+\begin{minipage}[c]{.76\linewidth}
+\raggedright
+\textbf{#2}\quad\code{#1}\par
+{\small #3\par #4}
+\end{minipage}\par\vspace{0.55em}
+}
+\caseblock{B075YMY2J7}{Cues agree and product recovers the label}
+{Two upholstered seats in the photograph. The title describes an accent-chair set.}
+{Label CHAIR. Image-only and title-only both predict CHAIR. Concat predicts STOOL\_SEATING, and product predicts CHAIR. This shows that combining two individually correct cues can still change the decision.}
+
+\caseblock{B001BQAMNW}{Text can help resolve a visual error}
+{A small wooden seat has a boxy frame. The title describes a set of vinyl dining chairs.}
+{Label CHAIR. Image-only and concat predict TABLE. Title-only and product predict CHAIR. The masked title retains descriptors such as dining and vinyl, even when the explicit class term is removed.}
+
+\caseblock{B075X4WBLM}{Both unimodal branches favor a plausible neighbor}
+{The product is described as an armless settee and photographed at a slight angle.}
+{Label SOFA. Image-only, title-only and product predict CHAIR, while concat predicts SOFA. A compact seat can resemble a chair, and this seed shows a fusion regression on that boundary.}
+
+\caseblock{B071NZ281W}{Fusion can follow the wrong cue}
+{The photograph shows a ceiling pendant with a visible bulb. The listing describes a glass pendant fixture.}
+{Label LIGHT\_FIXTURE. Image-only and concat predict LIGHT\_FIXTURE. Title-only and product predict LAMP. The two lighting categories share design vocabulary and imagery, so agreement with the title prediction can be unhelpful here.}
+
+{\footnotesize Catalog photographs from Amazon Berkeley Objects, CC BY 4.0, resized for display~[1]. The images match the frozen inventory.}
+
+\subsection{Implications for the ablation}
+The product and mean heads both retain the original image and title projections and use 214,666 parameters. Product's consistent positive macro-F1 deltas over the mean ablation suggest that additive and multiplicative feature blocks are not interchangeable on this cohort. The observed effect remains modest and can reverse on certain classes or listings. The lighting and seating examples give concrete categories for targeted follow-up.
+
+\section{Compute, reproducibility and limitations}
+\subsection{Measured compute}
+The frozen image encoder took 384.41 seconds for 7,216 images and the frozen title encoder took 297.02 seconds for 7,216 titles. These are separate Windows AMD64 CPU measurements at encoder batch size 32 with PyTorch 2.13.0+cpu. They include batch preprocessing, forward passes and transfers. They exclude model download and initialization. The two cached feature matrices contain approximately 35.23 MiB of float32 values before IDs, metadata and archive overhead.
+
+The collected head runs used Tesla T4 GPUs, Linux x86-64, PyTorch 2.14.1+cu130 and CUDA 13.0. The fit-loop ranges in Table~\ref{tab:compute} include training and validation for eight epochs, excluding feature extraction, notebook setup and artifact writes. The held-out scorer ran on CPU and includes batching, transfers, loss and metric computation from cached vectors. Its receipts do not specify a CPU model. These short scoring times are useful for describing this notebook workload. End-to-end latency for a fresh image--title pair requires encoder inference and a separate measurement.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Trainable head size and observed compute scopes. Cached test time covers the full 1,081-listing split and is reported as mean \(\pm\) sample SD.}
+\label{tab:compute}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model & Head parameters & T4 fit range (s) & CPU cached test (ms)\\ \midrule
+\ABOComputeRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+Product adds 16,384 trainable parameters over concat, an increase of about 8.3\%. Product and mean ablation have identical head size. Frozen encoders dominate the preparation time in this workflow. One shared cache allows the team to run all 15 heads without repeating encoder inference.
+
+\subsection{Reproduce the benchmark}
+The run is \code{abo-v1-main}. Start with the exact source ZIP and reviewed \code{abo-v1} cohort supplied to the team. The four notebooks prepare and verify the inputs, train or collect assigned runs, test the validation-selected checkpoints, and regenerate the analysis. The higher-level order is Prepare, Train/Collect, Test and Analysis. Notebook 02 can train any specified model--seed pairs in batches and later checks that each required pair appears once. The source and cohort must match \code{benchmark_lock.json}. Use the archived ZIP when replaying this lock because the lock fingerprints raw source bytes.
+
+\begin{tabularx}{\linewidth}{@{}p{.25\linewidth}Y@{}}
+\toprule
+Identifier & SHA-256\\ \midrule
+Manifest digest & \path{9742854841e0b0d1afe752dc080a990707b47ba82a109a0180b5abb90a158d1a}\\
+Benchmark lock & \path{2d72b043ddaade015dbfd883b6d1b253e4881191b4e40aa2ab66d5c7be8e7af3}\\
+Official source ZIP & \path{f0f61c8b41bbc418517149067c4f7c6ceae39516f5c634841da86651694640a4}\\
+Test comparison & \path{efd6de5d1382ddd7837a2f53a84621c1cc89198c7e7afeb40a7a1ac90e001838}\\
+\bottomrule
+\end{tabularx}
+
+\subsection{Limitations and conclusion}
+The reported variation covers three optimization seeds on one group-disjoint split. It does not estimate performance across splits, marketplaces, languages or domains. Only listings with both modalities and one of ten selected catalog labels enter the benchmark. The catalog taxonomy can differ from visual similarity, and duplicate discovery may miss some reused content. Masking covers the fixed class-name lexicon, leaving synonyms and morphology. The benchmark provides no comparison with raw titles or missing-modality inference.
+
+On this cohort, combining images and titles clearly improved mean macro-F1 over the stronger single modality. The equal-size ablation supports using a product interaction in this frozen-feature setup, with a 1.01-point mean gain over the mean feature. Remaining furniture errors and the seed-67 accuracy trade-off matter when choosing whether to adopt the more complex head. A second group split and a title-perturbation experiment would test how well the observed gains generalize.
+
+\clearpage
+\section{Team work and AI usage}
+The team's A3 allocation assigns dataset and image work to \vn{Nguyễn Hạo Thiên}, title and evaluation work to \vn{Nguyễn Anh Khoa}, and fusion and integration to \vn{Tạ Tuấn Khải}. This describes the planned division of work. \vn{Tạ Tuấn Khải} provided curation decisions and coordinated the official notebook workflow. The team should confirm individual contributions before submission.
+
+OpenAI Codex assisted with planning, code, tests, notebook orchestration, rule-based curation, results verification and drafting this report. The quantitative results come from the locked benchmark, per-run checkpoints and held-out predictions. The report uses aggregate analysis artifacts and verified matched examples. The repository's A3 disclosure records the scope of assistance~[6].
+
+\begin{samepage}
+\section*{References and experiment artifacts}
+\phantomsection
+\addcontentsline{toc}{section}{References and experiment artifacts}
+\begin{enumerate}
+\item Amazon and UC Berkeley. \source{https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/index.html}{Amazon Berkeley Objects dataset release, download and attribution}. Dataset license: CC BY 4.0.
+\item Collins et al. \source{https://openaccess.thecvf.com/content/CVPR2022/html/Collins_ABO_Dataset_and_Benchmarks_for_Real-World_3D_Object_Understanding_CVPR_2022_paper.html}{ABO: Dataset and Benchmarks for Real-World 3D Object Understanding}. CVPR, 2022.
+\item He et al. \source{https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html}{Deep Residual Learning for Image Recognition}. CVPR, 2016. See the \source{https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html}{torchvision ResNet-18 weights and transforms}.
+\item Sanh et al. \source{https://arxiv.org/abs/1910.01108}{DistilBERT, a distilled version of BERT}. 2019. See the \source{https://huggingface.co/distilbert/distilbert-base-uncased}{model and tokenizer}.
+\item Tiki-taka. \source{https://drive.google.com/drive/folders/1UMayAvNgLG3IM5x_C7dVYo_VJc8kcZi0}{Official suite} and \source{https://drive.google.com/drive/folders/1Sa2vh_SJiCH8ZsHjvW9fLZdYda61oKzm}{analysis outputs}, verified 22 November 2026. The analysis folder contains aggregate scores, class-level scores, agreement categories and matched errors. Access follows team Drive permissions.
+\item Tiki-taka. \source{https://github.com/TuanKhai1210/Deep-Learning-Benchmark-Suite/tree/feat/a3-basecode/configs/a3}{A3 source and reproduction guide} and \source{https://github.com/TuanKhai1210/Deep-Learning-Benchmark-Suite/blob/feat/a3-basecode/docs/a3-ai-usage.md}{A3 AI usage disclosure}.
+\item CO3133 Course Project Handbook v2, 14 September 2026, Sections 3--4, 7.6 and 25--32.
+\item Tiki-taka. Dataset EDA for the frozen \code{abo-v1} cohort, \path{runs/a3/eda-abo-v1/eda_summary.json} and \code{notebooks/a3_eda.ipynb} in the team archive. Read back and independently checked against the manifest, review decisions and image inventory on 23 November 2026.
+\item Tiki-taka. Modality input audit, verified on 23 November 2026 from the frozen cohort, locked feature caches and pinned tokenizer. Aggregate counts are packaged as \path{assets/modality-eda.json}.
+\end{enumerate}
+\end{samepage}
+\end{document}

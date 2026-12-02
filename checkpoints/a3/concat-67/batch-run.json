@@ -1,0 +1,27 @@
+{
+  "seed": 67,
+  "model": "concat",
+  "directory": "concat-67",
+  "validation": {
+    "epoch": 7,
+    "macro_f1": 0.9496761932735012,
+    "accuracy": 0.9529085755348206
+  },
+  "head_parameters": 198282,
+  "fit_loop_seconds": 0.9254209220000575,
+  "files": {
+    "run.json": "4566de59060592dd7a82c1ffae52040998dfae58028927552f22f76c18d4b5ce",
+    "history.json": "c716f56e961b53e1e37384d340dba376ab5ede803d08a01d9b044893b3623933",
+    "validation.json": "b7f8a2d9718ca4c3178b595e6217121e655a14bd2cc50c9638155e868466dad1",
+    "best.pt": "5f1bc1b2c131aa14fdfed4b335590e67af635c04acdf7342d5a3400ffe6c5c96"
+  },
+  "batch_id": "khai_69_concat",
+  "training_profile": {
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "processor": "x86_64",
+    "os": "Linux",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0"
+  }
+}

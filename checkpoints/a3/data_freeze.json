@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "reviewer": "khai",
+  "split_seed": 36,
+  "manifest_sha256": "9742854841e0b0d1afe752dc080a990707b47ba82a109a0180b5abb90a158d1a",
+  "image_files_sha256": "a6d62a829a3ed973c19854b96a43714293fd72e72e544e061d5a64de9b5407c7",
+  "audit_sha256": "f701519a167d91ac19ce7042dd6b2b6713eaaff00ebe1914375c090cb22bcd80",
+  "decisions_sha256": "fccab08dc71945e64882d221942252be55a590ef43d0552173b3f94133b4f115",
+  "candidate_pairs": 7221,
+  "excluded": 5,
+  "product_groups": 5281,
+  "split_counts": {
+    "train": {
+      "TABLE": 332,
+      "CHAIR": 894,
+      "LAMP": 256,
+      "STOOL_SEATING": 229,
+      "LIGHT_FIXTURE": 282,
+      "SOFA": 510,
+      "GROCERY": 1256,
+      "SHOES": 445,
+      "RUG": 530,
+      "WALL_ART": 318
+    },
+    "validation": {
+      "CHAIR": 192,
+      "TABLE": 71,
+      "STOOL_SEATING": 49,
+      "SOFA": 109,
+      "GROCERY": 269,
+      "SHOES": 96,
+      "RUG": 114,
+      "LIGHT_FIXTURE": 60,
+      "LAMP": 55,
+      "WALL_ART": 68
+    },
+    "test": {
+      "CHAIR": 192,
+      "TABLE": 71,
+      "SOFA": 109,
+      "STOOL_SEATING": 49,
+      "LAMP": 55,
+      "GROCERY": 269,
+      "SHOES": 95,
+      "RUG": 113,
+      "LIGHT_FIXTURE": 60,
+      "WALL_ART": 68
+    }
+  }
+}

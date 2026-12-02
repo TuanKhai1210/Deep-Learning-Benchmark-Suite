@@ -1,0 +1,10 @@
+comparison,left,right,seed,macro_f1_delta
+concat_vs_best_unimodal,concat,image-only,69420,0.037702941427460224
+concat_vs_best_unimodal,concat,image-only,67,0.035391724261253366
+concat_vs_best_unimodal,concat,image-only,69,0.03767362595125068
+product_vs_concat,product,concat,69420,0.012055293401557754
+product_vs_concat,product,concat,67,0.0008258038934948475
+product_vs_concat,product,concat,69,0.01195200250239592
+product_vs_mean,product,mean-ablation,69420,0.010677524384344439
+product_vs_mean,product,mean-ablation,67,0.0023570047776386716
+product_vs_mean,product,mean-ablation,69,0.01722206750583144

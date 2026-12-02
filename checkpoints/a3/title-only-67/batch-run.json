@@ -1,0 +1,27 @@
+{
+  "seed": 67,
+  "model": "title-only",
+  "directory": "title-only-67",
+  "validation": {
+    "epoch": 7,
+    "macro_f1": 0.8674182469479745,
+    "accuracy": 0.8836565017700195
+  },
+  "head_parameters": 116234,
+  "fit_loop_seconds": 0.7996231490000127,
+  "files": {
+    "run.json": "813a09d201d85c9c4a1df44b80cc4fdcf308ba591fd7cc7e395f01b12c85955d",
+    "history.json": "40e645514272afefaa6284cddffa6970bcb4b1707bbc122764464580c5a2bfc8",
+    "validation.json": "d2e076beecac6bb33854eb08c909e9e23feda41d777a3c1e1004b6401b9b9bbb",
+    "best.pt": "25af2ef82aedb8dfca9cfd58c77af913360e9194159d9208ee6947007ac2c74c"
+  },
+  "batch_id": "khai_all",
+  "training_profile": {
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "processor": "x86_64",
+    "os": "Linux",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "seed": 69,
+  "model": "product",
+  "directory": "product-69",
+  "validation": {
+    "epoch": 7,
+    "macro_f1": 0.9504198301279867,
+    "accuracy": 0.9529085755348206
+  },
+  "head_parameters": 214666,
+  "fit_loop_seconds": 1.0222621349998917,
+  "files": {
+    "run.json": "366e82d5e794dbc8e36dc297ee0fb186193f3c779ceff8d6f63572601e5bbf02",
+    "history.json": "12d9e7f62313b2da46db7e7a9edf9e53d0fae64a5100073a5a909f5675e2a929",
+    "validation.json": "1db82bcdad155e514abfc31acd9cc5eb14e1b4ecca9ae63e5fe4dc8054cc88b1",
+    "best.pt": "e1f40ceddb5909e826c07c47601c8516c35726be329ed1dff7ae14b69fb67893"
+  },
+  "batch_id": "khai_product",
+  "training_profile": {
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "processor": "x86_64",
+    "os": "Linux",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0"
+  }
+}
