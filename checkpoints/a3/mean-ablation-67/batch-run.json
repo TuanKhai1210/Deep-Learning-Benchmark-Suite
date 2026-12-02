@@ -1,0 +1,27 @@
+{
+  "seed": 67,
+  "model": "mean-ablation",
+  "directory": "mean-ablation-67",
+  "validation": {
+    "epoch": 7,
+    "macro_f1": 0.9475770842680344,
+    "accuracy": 0.9510618448257446
+  },
+  "head_parameters": 214666,
+  "fit_loop_seconds": 0.9809506260000944,
+  "files": {
+    "run.json": "82b500bedfcf5e6bd39ba3fb8292ec2c731c22657f5719c862c6791f5176bbf9",
+    "history.json": "9d2921302f5dcd197c204a20d5ea27d9f421d09376c01071b466eee4b54c81d5",
+    "validation.json": "8f6b6ff195b5391011db4cc03014e2f793f43021f8f78a60090d675b06483d50",
+    "best.pt": "34bbee069e1c2c6ac5a1971907bac1554a75f2b8ac2f23b12c1f7a5aa877ba8d"
+  },
+  "batch_id": "khai_all",
+  "training_profile": {
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "processor": "x86_64",
+    "os": "Linux",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0"
+  }
+}

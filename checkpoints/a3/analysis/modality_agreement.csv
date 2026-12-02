@@ -1,0 +1,16 @@
+seed,category,samples,concat_correct,product_correct
+67,agree_on_error,10,0,1
+67,both_correct,909,905,893
+67,different_errors,17,7,8
+67,image_only_correct,86,76,77
+67,title_only_correct,59,34,40
+69,agree_on_error,21,5,5
+69,both_correct,897,889,891
+69,different_errors,9,2,3
+69,image_only_correct,100,93,95
+69,title_only_correct,54,39,44
+69420,agree_on_error,21,7,4
+69420,both_correct,905,893,900
+69420,different_errors,10,5,5
+69420,image_only_correct,87,84,83
+69420,title_only_correct,58,33,40

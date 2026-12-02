@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "config": {
+    "batch_size": 128,
+    "epochs": 8,
+    "learning_rate": 0.001,
+    "projection": 128,
+    "model": "title-only",
+    "seed": 67
+  },
+  "manifest_sha256": "9742854841e0b0d1afe752dc080a990707b47ba82a109a0180b5abb90a158d1a",
+  "caches": {
+    "title": {
+      "schema": 1,
+      "modality": "title",
+      "manifest_sha256": "9742854841e0b0d1afe752dc080a990707b47ba82a109a0180b5abb90a158d1a",
+      "encoder": {
+        "model": "distilbert/distilbert-base-uncased",
+        "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+        "max_length": 64,
+        "title_policy": "masked",
+        "additional_phrases": [],
+        "mask_policy": {
+          "normalization": "NFKC and collapsed whitespace",
+          "train_support": {},
+          "masked_by_split": {
+            "train": {
+              "titles": 5052,
+              "changed": 2365
+            },
+            "validation": {
+              "titles": 1083,
+              "changed": 493
+            },
+            "test": {
+              "titles": 1081,
+              "changed": 479
+            }
+          }
+        },
+        "normalization": "NFKC and collapsed whitespace",
+        "titles_changed": 3337,
+        "transformers": "4.57.6",
+        "device": "cpu",
+        "batch_size": 32,
+        "seconds": 297.02013530000113,
+        "torch_version": "2.13.0+cpu",
+        "platform": "Windows AMD64"
+      },
+      "sha256": "ab68abf2968d0eea57a8a946655bb125480507c224caa76db8711ce27a5e9c52"
+    }
+  },
+  "classes": [
+    "GROCERY",
+    "SHOES",
+    "CHAIR",
+    "RUG",
+    "SOFA",
+    "WALL_ART",
+    "TABLE",
+    "LIGHT_FIXTURE",
+    "LAMP",
+    "STOOL_SEATING"
+  ],
+  "git_revision": null,
+  "git_status": null,
+  "device": "cuda",
+  "environment": {
+    "python_version": "3.13.16",
+    "torch_version": "2.14.1+cu130",
+    "numpy_version": "2.4.6",
+    "deterministic_algorithms": true,
+    "cuda_available": true,
+    "torch_cuda_version": "13.0",
+    "os": "Linux",
+    "os_release": "6.6.159+",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "torchvision_version": "0.29.1+cu130",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_bytes": 15637086208,
+        "total_memory_gb": 14.56,
+        "compute_capability": "7.5",
+        "multi_processor_count": 40
+      }
+    ],
+    "system_ram": {
+      "total_bytes": 13605818368,
+      "total_gb": 12.67
+    },
+    "precision": {
+      "float32_matmul_precision": "highest",
+      "cuda_matmul_allow_tf32": false
+    },
+    "cudnn": {
+      "available": true,
+      "enabled": true,
+      "version": 92800,
+      "allow_tf32": true,
+      "benchmark": false,
+      "deterministic": false
+    }
+  },
+  "trainable_head_parameters": 116234
+}

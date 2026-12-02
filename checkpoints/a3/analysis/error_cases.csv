@@ -1,0 +1,340 @@
+comparison,seed,sample_id,label,change,image-only,title-only,concat,product,mean-ablation,title,image_path
+product_vs_concat,69420,B00018HTFK,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,SOFA,"Strathwood Chaise Lounge Cushion, Hunter",71/71f18e17.jpg
+product_vs_mean,69420,B000BIZEXO,TABLE,corrected,TABLE,TABLE,TABLE,TABLE,CHAIR,Strathwood Bainbridge Cast Aluminum Round Table,cb/cb682160.jpg
+concat_vs_best_unimodal,69420,B000H7CYAA,CHAIR,corrected,TABLE,CHAIR,CHAIR,CHAIR,CHAIR,Strathwood Teak Chaise Lounge,81/8172a19f.jpg
+concat_vs_best_unimodal,69420,B000MFFCDI,CHAIR,corrected,SHOES,CHAIR,CHAIR,CHAIR,CHAIR,Strathwood Deluxe Anti-Gravity Adjustable Recliner,23/23ffa119.jpg
+concat_vs_best_unimodal,69420,B000P2068O,CHAIR,corrected,SOFA,CHAIR,CHAIR,CHAIR,CHAIR,"Strathwood Aspen Leather Chaise, Brown",7f/7f3df600.jpg
+concat_vs_best_unimodal,69420,B000W7OSQS,CHAIR,corrected,SHOES,CHAIR,CHAIR,CHAIR,CHAIR,Strathwood Talbot Hardwood Sling Chair,86/8690e813.jpg
+concat_vs_best_unimodal,69420,B000Y46ZRO,CHAIR,corrected,RUG,TABLE,CHAIR,CHAIR,CHAIR,Strathwood St. Thomas Cast Aluminum Deep Seating Collection,90/900ac602.jpg
+concat_vs_best_unimodal,69420,B0011N17IY,STOOL_SEATING,corrected,TABLE,WALL_ART,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,"Pinzon Ellington 26 inch Stool, Dark Brown Vinyl, Java",d7/d7a14cff.jpg
+product_vs_concat,69420,B001BQAMNW,CHAIR,corrected,TABLE,CHAIR,TABLE,CHAIR,CHAIR,"Pinzon Murdoch Birch and Vinyl Dining Chair, Set of 2",3b/3b82c259.jpg
+product_vs_concat,69420,B001CD1GGG,LAMP,corrected,CHAIR,LAMP,CHAIR,LAMP,CHAIR,Pinzon Polished Nickel Orb Floor Lamp with Black Shade,6d/6d366f9c.jpg
+product_vs_mean,69420,B001CD1GGG,LAMP,corrected,CHAIR,LAMP,CHAIR,LAMP,CHAIR,Pinzon Polished Nickel Orb Floor Lamp with Black Shade,6d/6d366f9c.jpg
+product_vs_concat,69420,B004C046UO,CHAIR,corrected,TABLE,CHAIR,TABLE,CHAIR,CHAIR,Strathwood Basics Chaise Lounge Chair with Textilene Fabric,85/85ae0ca6.jpg
+concat_vs_best_unimodal,69420,B01MSCV0FF,SHOES,corrected,CHAIR,SHOES,SHOES,SHOES,SHOES,"Amazon Brand - The Fix Women's Cantu Ruffle Ankle Wrap Dress Sandal, Black, 8.5 B US",6f/6f6a171b.jpg
+product_vs_concat,69420,B071NZ281W,LIGHT_FIXTURE,introduced_error,LIGHT_FIXTURE,LAMP,LIGHT_FIXTURE,LAMP,LAMP,"Amazon Brand – Stone & Beam Modern Farmhouse Glass Cylinder Pendant Light Fixture With Light Bulb - 4.75 Inch Shade, 10 - 58 Inch Cord, Oil-Rubbed Bronze",b5/b5f9428a.jpg
+product_vs_concat,69420,B0735V4DZZ,RUG,corrected,WALL_ART,RUG,WALL_ART,RUG,RUG,"Amazon Brand – Rivet Sunset Textured Geo Pattern Wool Runner Rug, 2'6"" x 8', Pink",f8/f8513018.jpg
+concat_vs_best_unimodal,69420,B073G5SWGP,GROCERY,corrected,SHOES,GROCERY,GROCERY,GROCERY,GROCERY,"Creamy Ginger Snap Flavored Cookie Spread, 12 oz",ed/ed578883.jpg
+product_vs_mean,69420,B073G856K4,CHAIR,introduced_error,SOFA,SHOES,SOFA,SOFA,CHAIR,Urban Living Skyline Lane Collection Lane Collection Loveseat Loveseat Klein Emerald,a1/a1267f36.jpg
+product_vs_concat,69420,B073P17T67,WALL_ART,corrected,LIGHT_FIXTURE,WALL_ART,LIGHT_FIXTURE,WALL_ART,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Modern Black and White Photo of Flatiron Building, Black Frame, 18"" x 26""",ca/ca96d86a.jpg
+product_vs_mean,69420,B073P17T67,WALL_ART,corrected,LIGHT_FIXTURE,WALL_ART,LIGHT_FIXTURE,WALL_ART,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Modern Black and White Photo of Flatiron Building, Black Frame, 18"" x 26""",ca/ca96d86a.jpg
+product_vs_concat,69420,B073P1H6CN,WALL_ART,corrected,LIGHT_FIXTURE,WALL_ART,LIGHT_FIXTURE,WALL_ART,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Modern Black and White Photo of Flatiron Building, Black Frame, 38"" x 26""",96/9644e856.jpg
+product_vs_mean,69420,B073P1H6CN,WALL_ART,corrected,LIGHT_FIXTURE,WALL_ART,LIGHT_FIXTURE,WALL_ART,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Modern Black and White Photo of Flatiron Building, Black Frame, 38"" x 26""",96/9644e856.jpg
+concat_vs_best_unimodal,69420,B073P1N48F,WALL_ART,corrected,GROCERY,WALL_ART,WALL_ART,WALL_ART,WALL_ART,"Amazon Brand – Rivet Black and White Print of 1892 Bulb in Black Frame, 15"" x 18""",33/338c2e48.jpg
+concat_vs_best_unimodal,69420,B074MGFZG8,GROCERY,corrected,WALL_ART,GROCERY,GROCERY,GROCERY,WALL_ART,"365 Everyday Value, 100% Recycled Facial Tissue, 95 Count",7f/7f205917.jpg
+product_vs_mean,69420,B074MGFZG8,GROCERY,corrected,WALL_ART,GROCERY,GROCERY,GROCERY,WALL_ART,"365 Everyday Value, 100% Recycled Facial Tissue, 95 Count",7f/7f205917.jpg
+concat_vs_best_unimodal,69420,B075WZBTGZ,SOFA,introduced_error,SOFA,CHAIR,CHAIR,SOFA,SOFA,"Tweed Swatch, Stone & Beam",da/da6b6bdf.jpg
+product_vs_concat,69420,B075WZBTGZ,SOFA,corrected,SOFA,CHAIR,CHAIR,SOFA,SOFA,"Tweed Swatch, Stone & Beam",da/da6b6bdf.jpg
+concat_vs_best_unimodal,69420,B075X2YJHZ,LAMP,corrected,LIGHT_FIXTURE,LAMP,LAMP,LAMP,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Vintage Industrial Spotlight Tripod Floor Lamp With LED Light Bulb - 25.5 x 25.5 x 60 Inches, Black",6b/6bcc53d0.jpg
+product_vs_mean,69420,B075X2YJHZ,LAMP,corrected,LIGHT_FIXTURE,LAMP,LAMP,LAMP,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Vintage Industrial Spotlight Tripod Floor Lamp With LED Light Bulb - 25.5 x 25.5 x 60 Inches, Black",6b/6bcc53d0.jpg
+concat_vs_best_unimodal,69420,B075X342T5,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Stone & Beam Westport Modern Nailhead Upholstered Accent Arm Chair, 36""W, Stone Brown",e0/e0f6a45f.jpg
+product_vs_concat,69420,B075X342T5,CHAIR,corrected,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Stone & Beam Westport Modern Nailhead Upholstered Accent Arm Chair, 36""W, Stone Brown",e0/e0f6a45f.jpg
+concat_vs_best_unimodal,69420,B075X4WBLM,SOFA,corrected,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Amazon Brand – Stone & Beam St. Cloud ModernArmless Straight Back Settee, 49""W, Tan",89/894f14a1.jpg
+product_vs_concat,69420,B075X4WBLM,SOFA,introduced_error,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Amazon Brand – Stone & Beam St. Cloud ModernArmless Straight Back Settee, 49""W, Tan",89/894f14a1.jpg
+concat_vs_best_unimodal,69420,B075YMY2J7,CHAIR,introduced_error,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"Amazon Brand – Rivet Roger 2-Pack Mid-Century 2-Tone Accent Chairs, 34.8""H, Navy and Grey",49/4916a7f2.jpg
+product_vs_concat,69420,B075YMY2J7,CHAIR,corrected,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"Amazon Brand – Rivet Roger 2-Pack Mid-Century 2-Tone Accent Chairs, 34.8""H, Navy and Grey",49/4916a7f2.jpg
+product_vs_mean,69420,B075YP38DX,CHAIR,introduced_error,STOOL_SEATING,CHAIR,STOOL_SEATING,STOOL_SEATING,CHAIR,"Amazon Brand – Rivet Tina Mid-Century Modern Curved Back Kitchen Dining Chairs, 25""W x 36""H, Ash Grey, Set of 2",d6/d6826e7f.jpg
+concat_vs_best_unimodal,69420,B075YPTF1L,STOOL_SEATING,corrected,TABLE,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,"Amazon Brand – Rivet Modern Industrial Wood and Metal Kitchen Counter Bar Stool, 25.6""H, Oak, Black",be/beb28641.jpg
+concat_vs_best_unimodal,69420,B075YV7SP7,CHAIR,introduced_error,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"Amazon Brand – Stone & Beam Jenny High-Back Dining Room Kitchen Chairs, 39 Inch Height, Set of 2, Slate Grey",a3/a36bf239.jpg
+product_vs_concat,69420,B075YV7SP7,CHAIR,corrected,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"Amazon Brand – Stone & Beam Jenny High-Back Dining Room Kitchen Chairs, 39 Inch Height, Set of 2, Slate Grey",a3/a36bf239.jpg
+concat_vs_best_unimodal,69420,B075YV7SQY,CHAIR,corrected,STOOL_SEATING,CHAIR,CHAIR,CHAIR,CHAIR,"Amazon Brand – Rivet Mid-Century Modern Curved Back Accent Dining Room Chair, 22,8""W, Light Grey",a3/a3e705af.jpg
+concat_vs_best_unimodal,69420,B075Z96KX3,CHAIR,introduced_error,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"Amazon Brand – Rivet Mid-Century Industrial Canvas Set of 2 Dining Room Kitchen Chairs, 31.5 Inch Height, Grey",97/978f1bc8.jpg
+product_vs_concat,69420,B075Z96KX3,CHAIR,corrected,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"Amazon Brand – Rivet Mid-Century Industrial Canvas Set of 2 Dining Room Kitchen Chairs, 31.5 Inch Height, Grey",97/978f1bc8.jpg
+product_vs_concat,69420,B075ZVKS8L,SOFA,corrected,CHAIR,SOFA,CHAIR,SOFA,SOFA,"Stone & Beam Hemp Swatch, Stone & Beam",f7/f720381b.jpg
+concat_vs_best_unimodal,69420,B07B4D8945,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Amazon Brand – Rivet Edgewest Low Back Modern Accent Chair, 34""W, Beige",fc/fc0007d0.jpg
+product_vs_concat,69420,B07B4D8945,CHAIR,corrected,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Amazon Brand – Rivet Edgewest Low Back Modern Accent Chair, 34""W, Beige",fc/fc0007d0.jpg
+concat_vs_best_unimodal,69420,B07B4H26MQ,SOFA,corrected,CHAIR,CHAIR,SOFA,SOFA,CHAIR,"Amazon Brand – Rivet Kaden Mid-Century Modern Adjustable Headrest Leather Loveseat Sofa, 61.8""W, Black Leather",0f/0f253c77.jpg
+product_vs_mean,69420,B07B4H26MQ,SOFA,corrected,CHAIR,CHAIR,SOFA,SOFA,CHAIR,"Amazon Brand – Rivet Kaden Mid-Century Modern Adjustable Headrest Leather Loveseat Sofa, 61.8""W, Black Leather",0f/0f253c77.jpg
+concat_vs_best_unimodal,69420,B07B4N273D,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Amazon Brand – Rivet Edgewest Low Back Modern Accent Chair, 34""W, Charcoal Grey",13/13684eb8.jpg
+product_vs_concat,69420,B07B4N273D,CHAIR,corrected,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Amazon Brand – Rivet Edgewest Low Back Modern Accent Chair, 34""W, Charcoal Grey",13/13684eb8.jpg
+concat_vs_best_unimodal,69420,B07B4NW75W,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Amazon Brand – Rivet Edgewest Low Back Modern Accent Chair, 34""W, Blue Ink",61/61dd199b.jpg
+product_vs_concat,69420,B07B4NW75W,CHAIR,corrected,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Amazon Brand – Rivet Edgewest Low Back Modern Accent Chair, 34""W, Blue Ink",61/61dd199b.jpg
+concat_vs_best_unimodal,69420,B07B4ZXMCK,RUG,corrected,CHAIR,RUG,RUG,CHAIR,CHAIR,"Amazon Brand – Stone & Beam Casual Plaid Runner Rug, 2' 6"" x 8', Flatweave, Beige, Brown, Orange",a2/a2e14887.jpg
+product_vs_concat,69420,B07B4ZXMCK,RUG,introduced_error,CHAIR,RUG,RUG,CHAIR,CHAIR,"Amazon Brand – Stone & Beam Casual Plaid Runner Rug, 2' 6"" x 8', Flatweave, Beige, Brown, Orange",a2/a2e14887.jpg
+product_vs_concat,69420,B07B51946F,LAMP,corrected,LIGHT_FIXTURE,LAMP,TABLE,LAMP,TABLE,"Amazon Brand – Rivet Mid Century Modern Industrial Fan Table Desk Lamp With 3 Edison Light Bulbs - 16.5 x 8 x 17.25 Inch, Wood Finish",d2/d2474d2e.jpg
+product_vs_mean,69420,B07B51946F,LAMP,corrected,LIGHT_FIXTURE,LAMP,TABLE,LAMP,TABLE,"Amazon Brand – Rivet Mid Century Modern Industrial Fan Table Desk Lamp With 3 Edison Light Bulbs - 16.5 x 8 x 17.25 Inch, Wood Finish",d2/d2474d2e.jpg
+concat_vs_best_unimodal,69420,B07B7B21QY,STOOL_SEATING,corrected,CHAIR,CHAIR,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,"Amazon Brand – Stone & Beam Modern Farmhouse Kitchen Counter-Height Wood Stools, Set of 2, 40.5""H, Distressed Grey",a4/a4a5f029.jpg
+concat_vs_best_unimodal,69420,B07B7B3CVQ,STOOL_SEATING,corrected,TABLE,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,"Amazon Brand – Stone & Beam Cottage Wood Bar Stool, 29""H, Creme White",c4/c4bff7e5.jpg
+concat_vs_best_unimodal,69420,B07B8445BB,STOOL_SEATING,corrected,TABLE,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,"Amazon Brand – Rivet Dayton Mid-Century Modern Metal Bar Stool, 24""H, Pack of 2, Beige",cb/cbccc903.jpg
+concat_vs_best_unimodal,69420,B07BWJCZCR,SOFA,corrected,CHAIR,CHAIR,SOFA,SOFA,SOFA,"Amazon Brand – Rivet Edgewest Modern Left Facing L Shape Sectional, Leather, 116""W, Saddle",dd/dde441b6.jpg
+concat_vs_best_unimodal,69420,B07CTNLFQX,SOFA,corrected,CHAIR,SOFA,SOFA,SOFA,CHAIR,"Rivet Pearl Swatch, Rivet",2f/2f92f78c.jpg
+product_vs_mean,69420,B07CTNLFQX,SOFA,corrected,CHAIR,SOFA,SOFA,SOFA,CHAIR,"Rivet Pearl Swatch, Rivet",2f/2f92f78c.jpg
+concat_vs_best_unimodal,69420,B07CTPR6YQ,SOFA,corrected,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Rivet Blue Eclipse Swatch, Rivet",88/88683142.jpg
+product_vs_concat,69420,B07CTPR6YQ,SOFA,introduced_error,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Rivet Blue Eclipse Swatch, Rivet",88/88683142.jpg
+concat_vs_best_unimodal,69420,B07DBF3V6X,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Amazon Brand – Ravenna Home Semple Button Tufted Nailhead Trim Accent Chair, 33""W, Linen",57/577340eb.jpg
+product_vs_concat,69420,B07DBF3V6X,CHAIR,corrected,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Amazon Brand – Ravenna Home Semple Button Tufted Nailhead Trim Accent Chair, 33""W, Linen",57/577340eb.jpg
+concat_vs_best_unimodal,69420,B07DM6YVJH,STOOL_SEATING,corrected,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"2L Lifestyle Pierson Air Lift Adjustable Bar Stools Set of 2, Small, Black",1e/1e944310.jpg
+product_vs_concat,69420,B07DM6YVJH,STOOL_SEATING,introduced_error,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"2L Lifestyle Pierson Air Lift Adjustable Bar Stools Set of 2, Small, Black",1e/1e944310.jpg
+concat_vs_best_unimodal,69420,B07FKKC81K,CHAIR,corrected,RUG,CHAIR,CHAIR,CHAIR,CHAIR,Amazon Brand - Solimo Musca Three Seater Fabric Recliner (Chocolate),16/16a5879a.jpg
+concat_vs_best_unimodal,69420,B07FKNCVNN,CHAIR,corrected,RUG,CHAIR,CHAIR,CHAIR,CHAIR,Amazon Brand - Solimo Capri Two Seater Fabric Recliner (Mocha),56/56059ec0.jpg
+concat_vs_best_unimodal,69420,B07HK3YKZF,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Industrial Rustic Single Pendant Chandelier Fixture with Light Bulb - 5.25 x 5.25 x 9.5 Inches, Oil-Rubbed Bronze",17/178103de.jpg
+concat_vs_best_unimodal,69420,B07HK8YHTB,LIGHT_FIXTURE,corrected,WALL_ART,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Contemporary Chandelier Light with Bulb, 47.44""H, Gold",20/209f892d.jpg
+product_vs_mean,69420,B07HKGKSMM,LAMP,corrected,LAMP,LAMP,LAMP,LAMP,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Industrial Adjustable Pharmacy Living Room Floor Lamp with LED Light Bulb - 10 x 31 x 51 Inches, Oil-Rubbed Bronze",6a/6a23406e.jpg
+product_vs_mean,69420,B07HSBRSVB,STOOL_SEATING,corrected,STOOL_SEATING,CHAIR,STOOL_SEATING,STOOL_SEATING,CHAIR,"Amazon Brand – Stone & Beam Kinsley Barstool 42""H, Ivory",25/25a823e0.jpg
+concat_vs_best_unimodal,69420,B07HZ4XHMX,SOFA,corrected,CHAIR,SOFA,SOFA,CHAIR,CHAIR,"Amazon Brand – Stone & Beam Carrigan Casual Loveseat, 68""W, Navy",f4/f4020c27.jpg
+product_vs_concat,69420,B07HZ4XHMX,SOFA,introduced_error,CHAIR,SOFA,SOFA,CHAIR,CHAIR,"Amazon Brand – Stone & Beam Carrigan Casual Loveseat, 68""W, Navy",f4/f4020c27.jpg
+concat_vs_best_unimodal,69420,B07JQKSDWW,SOFA,corrected,CHAIR,CHAIR,SOFA,SOFA,SOFA,"Amazon Brand – Ravenna Home Saxon Loveseat Recliner Sofa - 40 Inch, Black Leather",7a/7acc0232.jpg
+concat_vs_best_unimodal,69420,B07K2JG96F,CHAIR,introduced_error,CHAIR,TABLE,SOFA,CHAIR,CHAIR,"Stone & Beam Alloy Swatch, Stone & Beam",c0/c0388445.jpg
+product_vs_concat,69420,B07K2JG96F,CHAIR,corrected,CHAIR,TABLE,SOFA,CHAIR,CHAIR,"Stone & Beam Alloy Swatch, Stone & Beam",c0/c0388445.jpg
+product_vs_concat,69420,B07K2JGF4Q,SOFA,corrected,CHAIR,SOFA,CHAIR,SOFA,CHAIR,"Charcoal Swatch, Rivet",6d/6d9871eb.jpg
+product_vs_mean,69420,B07K2JGF4Q,SOFA,corrected,CHAIR,SOFA,CHAIR,SOFA,CHAIR,"Charcoal Swatch, Rivet",6d/6d9871eb.jpg
+concat_vs_best_unimodal,69420,B07KR9GKL1,CHAIR,corrected,LAMP,CHAIR,CHAIR,CHAIR,CHAIR,"Ivory Swatch, Ravenna Home",65/65b75a4d.jpg
+concat_vs_best_unimodal,69420,B07KRBDTVQ,CHAIR,corrected,SOFA,CHAIR,CHAIR,CHAIR,CHAIR,"Denim Blue Swatch, Ravenna Home",05/05f347b2.jpg
+product_vs_concat,69420,B07KTKPQGM,SOFA,introduced_error,SOFA,SOFA,SOFA,CHAIR,CHAIR,Stone & Beam Andover Andover Right Facing L Shape Sectional,8b/8b59e836.jpg
+product_vs_concat,69420,B07KTL6NRF,SOFA,introduced_error,SOFA,SOFA,SOFA,CHAIR,SOFA,Stone & Beam Andover Andover Left Facing U Shape Sectional,95/9505161d.jpg
+product_vs_mean,69420,B07KTL6NRF,SOFA,introduced_error,SOFA,SOFA,SOFA,CHAIR,SOFA,Stone & Beam Andover Andover Left Facing U Shape Sectional,95/9505161d.jpg
+concat_vs_best_unimodal,69420,B07L8ZPH4K,SHOES,corrected,GROCERY,SHOES,SHOES,SHOES,SHOES,"The Drop Women's Valencia Pointed Toe Mule Sandal, Silver, 8.5",21/219d6534.jpg
+concat_vs_best_unimodal,69420,B07MBFDWY5,LAMP,corrected,LIGHT_FIXTURE,LAMP,LAMP,LAMP,LAMP,"Amazon Brand – Ravenna Home Floor Lamp with Shelves, LED Light Bulb included, 62.75""H, Black",a8/a8ace80f.jpg
+concat_vs_best_unimodal,69420,B07MHMSDPL,TABLE,corrected,SHOES,LAMP,TABLE,TABLE,TABLE,"Amazon Brand – Ravenna Home Moroccan-Pattern Ceramic Garden Stool or Side Table, 16""H, Light Blue",c1/c1dddadc.jpg
+product_vs_mean,69420,B07P6JVMJL,SOFA,corrected,SOFA,SOFA,SOFA,SOFA,CHAIR,"Amazon Brand – Rivet Cove Modern Tufted Loveseat with Tapered Legs, Mid-Century, 56""W, Caramel",f7/f79fd80e.jpg
+product_vs_concat,69420,B07PBZ3VJ3,SOFA,introduced_error,SOFA,CHAIR,SOFA,CHAIR,CHAIR,"Amazon Brand – Stone & Beam Kristin Mid-Century Wood-Framed Sleeper Armchair, 55.5""W, Charcoal",5d/5d4e087c.jpg
+product_vs_concat,69420,B07PBZL4BX,SOFA,introduced_error,SOFA,CHAIR,SOFA,CHAIR,CHAIR,"Amazon Brand – Stone & Beam Kristin Mid-Century Wood-Framed Sleeper Armchair, 55.5""W, Azure",21/217a8675.jpg
+concat_vs_best_unimodal,69420,B07Q3WM66Q,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,SOFA,CHAIR,AmazonBasics Adjustable 14-Position 41-inch Memory Foam Floor Chair - Navy,4f/4f2ccaf9.jpg
+product_vs_mean,69420,B07Q3WM66Q,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,SOFA,CHAIR,AmazonBasics Adjustable 14-Position 41-inch Memory Foam Floor Chair - Navy,4f/4f2ccaf9.jpg
+concat_vs_best_unimodal,69420,B07QD5SGKP,LIGHT_FIXTURE,corrected,TABLE,LIGHT_FIXTURE,LIGHT_FIXTURE,TABLE,LIGHT_FIXTURE,"Amazon Brand – Ravenna Home Classic Flush Mount, 6.25""H, Bronze",9a/9ab12d3c.jpg
+product_vs_concat,69420,B07QD5SGKP,LIGHT_FIXTURE,introduced_error,TABLE,LIGHT_FIXTURE,LIGHT_FIXTURE,TABLE,LIGHT_FIXTURE,"Amazon Brand – Ravenna Home Classic Flush Mount, 6.25""H, Bronze",9a/9ab12d3c.jpg
+product_vs_mean,69420,B07QD5SGKP,LIGHT_FIXTURE,introduced_error,TABLE,LIGHT_FIXTURE,LIGHT_FIXTURE,TABLE,LIGHT_FIXTURE,"Amazon Brand – Ravenna Home Classic Flush Mount, 6.25""H, Bronze",9a/9ab12d3c.jpg
+concat_vs_best_unimodal,69420,B07QGHTCY4,LIGHT_FIXTURE,corrected,TABLE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Ravenna Home Casual Flush Mount, 3""H, Oil-Rubbed Bronze",24/240c1715.jpg
+product_vs_concat,69420,B07QHK238C,LAMP,corrected,LIGHT_FIXTURE,LAMP,LIGHT_FIXTURE,LAMP,LAMP,"Amazon Brand – Stone & Beam Ceramic Table Lamp, 18""H, Crackle Dark Blue",90/906241b0.jpg
+concat_vs_best_unimodal,69420,B07QJ24FSL,CHAIR,introduced_error,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"Amazon Brand – Ravenna Home Dining Chairs, Set of 2, 40""H, Praline",36/3675f9cf.jpg
+product_vs_concat,69420,B07QJ24FSL,CHAIR,corrected,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"Amazon Brand – Ravenna Home Dining Chairs, Set of 2, 40""H, Praline",36/3675f9cf.jpg
+concat_vs_best_unimodal,69420,B07QJL73XD,LAMP,corrected,LIGHT_FIXTURE,TABLE,LAMP,LAMP,LAMP,"Amazon Brand – Stone & Beam Ceramic Table Lamp, 18""H, Crackle Cream",91/916924de.jpg
+concat_vs_best_unimodal,69420,B07RJY9Y52,GROCERY,corrected,LIGHT_FIXTURE,GROCERY,GROCERY,GROCERY,GROCERY,"Whole Foods Market, Pomegranate Italian Soda, 25.4 fl oz",33/3316d3c3.jpg
+concat_vs_best_unimodal,69420,B07RM4LP6J,GROCERY,corrected,LAMP,GROCERY,GROCERY,GROCERY,GROCERY,"Whole Foods Market, Ultrasonic Diffuser, Kanso",db/dbda55e1.jpg
+concat_vs_best_unimodal,69420,B0824F9LJN,LAMP,corrected,WALL_ART,CHAIR,LAMP,LAMP,CHAIR,"Amazon Brand – Ravenna Home Contemporary Mini Glass Accent Table Lamp, LED Bulb Included, 9.75""H, Tortoiseshell",dc/dc813b5f.jpg
+product_vs_mean,69420,B0824F9LJN,LAMP,corrected,WALL_ART,CHAIR,LAMP,LAMP,CHAIR,"Amazon Brand – Ravenna Home Contemporary Mini Glass Accent Table Lamp, LED Bulb Included, 9.75""H, Tortoiseshell",dc/dc813b5f.jpg
+concat_vs_best_unimodal,69420,B0824FRXYG,LAMP,corrected,LIGHT_FIXTURE,LAMP,LAMP,LAMP,LAMP,"Amazon Brand – Ravenna Home Traditional Ceramic Table Lamp with Tonal Geometric Design, LED Bulb Included, 22.5""H, Beige",bc/bcb49c84.jpg
+concat_vs_best_unimodal,69420,B082DN26GC,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Rivet 2-Light Plug-In Wall Sconce with Glossy White Shades, LED Bulbs Included, 24""H, Antique Brass",b5/b537a5b4.jpg
+concat_vs_best_unimodal,69420,B082VFS7ZW,CHAIR,introduced_error,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"Amazon Brand - Ravenna Home Archer Steel-Framed Outdoor Patio Swivel Dining Chairs, Set of 2, 35""H, Gray",80/80d6fed6.jpg
+product_vs_concat,69420,B082VFS7ZW,CHAIR,corrected,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"Amazon Brand - Ravenna Home Archer Steel-Framed Outdoor Patio Swivel Dining Chairs, Set of 2, 35""H, Gray",80/80d6fed6.jpg
+concat_vs_best_unimodal,69420,B082VLRCBX,SOFA,corrected,CHAIR,SOFA,SOFA,SOFA,CHAIR,"Amazon Brand – Rivet Alonzo Contemporary Upholstered Loveseat Sofa, 64""W, Light Grey",8a/8affed81.jpg
+product_vs_mean,69420,B082VLRCBX,SOFA,corrected,CHAIR,SOFA,SOFA,SOFA,CHAIR,"Amazon Brand – Rivet Alonzo Contemporary Upholstered Loveseat Sofa, 64""W, Light Grey",8a/8affed81.jpg
+concat_vs_best_unimodal,69420,B082XLFFCG,LAMP,corrected,LIGHT_FIXTURE,LAMP,LAMP,LAMP,LAMP,"Amazon Brand – Rivet Globe Stick Table Lamp, 19""H, White Marble",92/9210103e.jpg
+concat_vs_best_unimodal,69420,B085559VGM,CHAIR,corrected,STOOL_SEATING,CHAIR,CHAIR,CHAIR,CHAIR,"Amazon Brand - Rivet Alva Modern Curved-Back Plastic Dining Chair, 23.2""W, Nude Pink",5c/5cc0501a.jpg
+concat_vs_best_unimodal,69420,B0857JZKYB,CHAIR,introduced_error,CHAIR,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,CHAIR,"Amazon Brand – Stone & Beam Birch Wishbone Counter-Height Barstool, 35.5""H, Natural",60/60716d39.jpg
+product_vs_mean,69420,B0857JZKYB,CHAIR,introduced_error,CHAIR,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,CHAIR,"Amazon Brand – Stone & Beam Birch Wishbone Counter-Height Barstool, 35.5""H, Natural",60/60716d39.jpg
+concat_vs_best_unimodal,69420,B085FHVGWV,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,SOFA,CHAIR,"Amazon Brand – Ravenna Home Recliner Chair, 37""W, Beige",7a/7a542a9f.jpg
+product_vs_mean,69420,B085FHVGWV,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,SOFA,CHAIR,"Amazon Brand – Ravenna Home Recliner Chair, 37""W, Beige",7a/7a542a9f.jpg
+product_vs_concat,67,B000BIVK1Y,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,Strathwood Bainbridge Cast Aluminum Chaise Lounge with Cushion,21/21580ab7.jpg
+product_vs_mean,67,B000BIVK1Y,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,Strathwood Bainbridge Cast Aluminum Chaise Lounge with Cushion,21/21580ab7.jpg
+product_vs_concat,67,B000H7CYAA,CHAIR,introduced_error,CHAIR,TABLE,CHAIR,TABLE,CHAIR,Strathwood Teak Chaise Lounge,81/8172a19f.jpg
+product_vs_mean,67,B000H7CYAA,CHAIR,introduced_error,CHAIR,TABLE,CHAIR,TABLE,CHAIR,Strathwood Teak Chaise Lounge,81/8172a19f.jpg
+concat_vs_best_unimodal,67,B000MFFCDI,CHAIR,corrected,SHOES,CHAIR,CHAIR,CHAIR,CHAIR,Strathwood Deluxe Anti-Gravity Adjustable Recliner,23/23ffa119.jpg
+product_vs_concat,67,B000W7OSQS,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,Strathwood Talbot Hardwood Sling Chair,86/8690e813.jpg
+product_vs_mean,67,B000W7OSQS,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,Strathwood Talbot Hardwood Sling Chair,86/8690e813.jpg
+concat_vs_best_unimodal,67,B000Y46ZRO,CHAIR,corrected,RUG,TABLE,CHAIR,CHAIR,CHAIR,Strathwood St. Thomas Cast Aluminum Deep Seating Collection,90/900ac602.jpg
+concat_vs_best_unimodal,67,B0011N17IY,STOOL_SEATING,corrected,TABLE,GROCERY,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,"Pinzon Ellington 26 inch Stool, Dark Brown Vinyl, Java",d7/d7a14cff.jpg
+concat_vs_best_unimodal,67,B001BQAMNW,CHAIR,introduced_error,CHAIR,TABLE,TABLE,TABLE,CHAIR,"Pinzon Murdoch Birch and Vinyl Dining Chair, Set of 2",3b/3b82c259.jpg
+product_vs_mean,67,B001BQAMNW,CHAIR,introduced_error,CHAIR,TABLE,TABLE,TABLE,CHAIR,"Pinzon Murdoch Birch and Vinyl Dining Chair, Set of 2",3b/3b82c259.jpg
+product_vs_concat,67,B001CD1GGG,LAMP,corrected,CHAIR,LAMP,CHAIR,LAMP,LAMP,Pinzon Polished Nickel Orb Floor Lamp with Black Shade,6d/6d366f9c.jpg
+product_vs_concat,67,B001L5TWHU,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,TABLE,CHAIR,Strathwood Camano All-Weather Wicker Sun Lounge,26/266d3f4a.jpg
+product_vs_mean,67,B001L5TWHU,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,TABLE,CHAIR,Strathwood Camano All-Weather Wicker Sun Lounge,26/266d3f4a.jpg
+product_vs_concat,67,B002KQ53NG,CHAIR,corrected,SOFA,CHAIR,SOFA,CHAIR,SOFA,"Strathwood Chaise Lounge Cushion, Navy",1b/1b1b1640.jpg
+product_vs_mean,67,B002KQ53NG,CHAIR,corrected,SOFA,CHAIR,SOFA,CHAIR,SOFA,"Strathwood Chaise Lounge Cushion, Navy",1b/1b1b1640.jpg
+concat_vs_best_unimodal,67,B008U4QK1G,SOFA,introduced_error,SOFA,CHAIR,CHAIR,SOFA,SOFA,Strathwood Rhodes Deep Seat Loveseat,7b/7b787fd8.jpg
+product_vs_concat,67,B008U4QK1G,SOFA,corrected,SOFA,CHAIR,CHAIR,SOFA,SOFA,Strathwood Rhodes Deep Seat Loveseat,7b/7b787fd8.jpg
+concat_vs_best_unimodal,67,B01MSCV0FF,SHOES,corrected,CHAIR,SHOES,SHOES,SHOES,SHOES,"Amazon Brand - The Fix Women's Cantu Ruffle Ankle Wrap Dress Sandal, Black, 8.5 B US",6f/6f6a171b.jpg
+product_vs_concat,67,B0719STM26,RUG,corrected,GROCERY,RUG,WALL_ART,RUG,LAMP,"nuLOOM Rikki Braided Border Jute Area Rug, 8' Round, Off-white",ac/ac89c938.jpg
+product_vs_mean,67,B0719STM26,RUG,corrected,GROCERY,RUG,WALL_ART,RUG,LAMP,"nuLOOM Rikki Braided Border Jute Area Rug, 8' Round, Off-white",ac/ac89c938.jpg
+product_vs_concat,67,B0719STM6D,RUG,corrected,WALL_ART,RUG,WALL_ART,RUG,WALL_ART,"Amazon Brand – Stone & Beam Modern Dusk Wool Rug, 8' x 10', Tan",a8/a8f94828.jpg
+product_vs_mean,67,B0719STM6D,RUG,corrected,WALL_ART,RUG,WALL_ART,RUG,WALL_ART,"Amazon Brand – Stone & Beam Modern Dusk Wool Rug, 8' x 10', Tan",a8/a8f94828.jpg
+concat_vs_best_unimodal,67,B071NZ281W,LIGHT_FIXTURE,introduced_error,LIGHT_FIXTURE,LAMP,LAMP,LAMP,LAMP,"Amazon Brand – Stone & Beam Modern Farmhouse Glass Cylinder Pendant Light Fixture With Light Bulb - 4.75 Inch Shade, 10 - 58 Inch Cord, Oil-Rubbed Bronze",b5/b5f9428a.jpg
+concat_vs_best_unimodal,67,B071X59B6W,GROCERY,introduced_error,GROCERY,GROCERY,SHOES,SHOES,SHOES,Bronze Die Cut Millerighe Pasta,cc/cccf9205.jpg
+concat_vs_best_unimodal,67,B0735V4DZZ,RUG,corrected,WALL_ART,RUG,RUG,RUG,WALL_ART,"Amazon Brand – Rivet Sunset Textured Geo Pattern Wool Runner Rug, 2'6"" x 8', Pink",f8/f8513018.jpg
+product_vs_mean,67,B0735V4DZZ,RUG,corrected,WALL_ART,RUG,RUG,RUG,WALL_ART,"Amazon Brand – Rivet Sunset Textured Geo Pattern Wool Runner Rug, 2'6"" x 8', Pink",f8/f8513018.jpg
+concat_vs_best_unimodal,67,B073G5SWGP,GROCERY,corrected,SHOES,GROCERY,GROCERY,GROCERY,GROCERY,"Creamy Ginger Snap Flavored Cookie Spread, 12 oz",ed/ed578883.jpg
+product_vs_mean,67,B073P17T67,WALL_ART,corrected,WALL_ART,WALL_ART,WALL_ART,WALL_ART,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Modern Black and White Photo of Flatiron Building, Black Frame, 18"" x 26""",ca/ca96d86a.jpg
+concat_vs_best_unimodal,67,B073P1H6CN,WALL_ART,corrected,LIGHT_FIXTURE,WALL_ART,WALL_ART,WALL_ART,WALL_ART,"Amazon Brand – Stone & Beam Modern Black and White Photo of Flatiron Building, Black Frame, 38"" x 26""",96/9644e856.jpg
+concat_vs_best_unimodal,67,B073P1N48F,WALL_ART,corrected,GROCERY,WALL_ART,WALL_ART,WALL_ART,WALL_ART,"Amazon Brand – Rivet Black and White Print of 1892 Bulb in Black Frame, 15"" x 18""",33/338c2e48.jpg
+product_vs_concat,67,B074MGFZG8,GROCERY,corrected,WALL_ART,GROCERY,WALL_ART,GROCERY,GROCERY,"365 Everyday Value, 100% Recycled Facial Tissue, 95 Count",7f/7f205917.jpg
+concat_vs_best_unimodal,67,B075X2YJHZ,LAMP,corrected,LIGHT_FIXTURE,LAMP,LAMP,LAMP,LAMP,"Amazon Brand – Stone & Beam Vintage Industrial Spotlight Tripod Floor Lamp With LED Light Bulb - 25.5 x 25.5 x 60 Inches, Black",6b/6bcc53d0.jpg
+product_vs_mean,67,B075X4WBLM,SOFA,corrected,SOFA,SOFA,SOFA,SOFA,CHAIR,"Amazon Brand – Stone & Beam St. Cloud ModernArmless Straight Back Settee, 49""W, Tan",89/894f14a1.jpg
+concat_vs_best_unimodal,67,B075YP38DX,CHAIR,corrected,STOOL_SEATING,CHAIR,CHAIR,STOOL_SEATING,STOOL_SEATING,"Amazon Brand – Rivet Tina Mid-Century Modern Curved Back Kitchen Dining Chairs, 25""W x 36""H, Ash Grey, Set of 2",d6/d6826e7f.jpg
+product_vs_concat,67,B075YP38DX,CHAIR,introduced_error,STOOL_SEATING,CHAIR,CHAIR,STOOL_SEATING,STOOL_SEATING,"Amazon Brand – Rivet Tina Mid-Century Modern Curved Back Kitchen Dining Chairs, 25""W x 36""H, Ash Grey, Set of 2",d6/d6826e7f.jpg
+concat_vs_best_unimodal,67,B075YPTF1L,STOOL_SEATING,corrected,TABLE,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,"Amazon Brand – Rivet Modern Industrial Wood and Metal Kitchen Counter Bar Stool, 25.6""H, Oak, Black",be/beb28641.jpg
+concat_vs_best_unimodal,67,B075ZV5STV,SOFA,corrected,CHAIR,SHOES,SOFA,SOFA,SOFA,"Stone & Beam Denim Swatch, Stone & Beam",d0/d08e3548.jpg
+concat_vs_best_unimodal,67,B075ZVKS8L,SOFA,corrected,CHAIR,SOFA,SOFA,SOFA,SOFA,"Stone & Beam Hemp Swatch, Stone & Beam",f7/f720381b.jpg
+product_vs_concat,67,B07B4NW75W,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,SOFA,"Amazon Brand – Rivet Edgewest Low Back Modern Accent Chair, 34""W, Blue Ink",61/61dd199b.jpg
+concat_vs_best_unimodal,67,B07B4SMLML,RUG,corrected,TABLE,RUG,RUG,RUG,RUG,"Amazon Brand – Stone & Beam Casual Plaid Area Rug, 8 x 10 Foot, Flatweave, Light Grey, Beige",22/22cb4ba6.jpg
+concat_vs_best_unimodal,67,B07B4ZXMCK,RUG,corrected,CHAIR,RUG,RUG,RUG,CHAIR,"Amazon Brand – Stone & Beam Casual Plaid Runner Rug, 2' 6"" x 8', Flatweave, Beige, Brown, Orange",a2/a2e14887.jpg
+product_vs_mean,67,B07B4ZXMCK,RUG,corrected,CHAIR,RUG,RUG,RUG,CHAIR,"Amazon Brand – Stone & Beam Casual Plaid Runner Rug, 2' 6"" x 8', Flatweave, Beige, Brown, Orange",a2/a2e14887.jpg
+concat_vs_best_unimodal,67,B07B7B21QY,STOOL_SEATING,corrected,CHAIR,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,"Amazon Brand – Stone & Beam Modern Farmhouse Kitchen Counter-Height Wood Stools, Set of 2, 40.5""H, Distressed Grey",a4/a4a5f029.jpg
+product_vs_concat,67,B07BWLC7ZR,CHAIR,corrected,SOFA,SOFA,SOFA,CHAIR,SOFA,"Amazon Brand – Stone & Beam Andover Right-Facing L-Shape Sectional, 124""W, Saddle-Colored Leather",e0/e02ae75b.jpg
+product_vs_mean,67,B07BWLC7ZR,CHAIR,corrected,SOFA,SOFA,SOFA,CHAIR,SOFA,"Amazon Brand – Stone & Beam Andover Right-Facing L-Shape Sectional, 124""W, Saddle-Colored Leather",e0/e02ae75b.jpg
+concat_vs_best_unimodal,67,B07CSTYZFY,CHAIR,introduced_error,CHAIR,SOFA,SOFA,SOFA,SOFA,"Stone & Beam Linen Swatch, Stone & Beam",58/58039385.jpg
+product_vs_concat,67,B07CSYLKTQ,CHAIR,introduced_error,CHAIR,SOFA,CHAIR,SOFA,CHAIR,"Rivet Aged Black Swatch, Rivet",70/70688650.jpg
+product_vs_mean,67,B07CSYLKTQ,CHAIR,introduced_error,CHAIR,SOFA,CHAIR,SOFA,CHAIR,"Rivet Aged Black Swatch, Rivet",70/70688650.jpg
+concat_vs_best_unimodal,67,B07CTNLFQX,SOFA,corrected,CHAIR,SOFA,SOFA,SOFA,SOFA,"Rivet Pearl Swatch, Rivet",2f/2f92f78c.jpg
+concat_vs_best_unimodal,67,B07DBDRMPB,LIGHT_FIXTURE,introduced_error,LIGHT_FIXTURE,LAMP,LAMP,LIGHT_FIXTURE,LAMP,"Amazon Brand – Ravenna Home Classic Fabric Semi-Flushmount Ceiling Pendant Light Fixture with 3 LED Light Bulbs - 15 x 15 x 11.5 Inches, Dark Bronze",1c/1cf71e6f.jpg
+product_vs_concat,67,B07DBDRMPB,LIGHT_FIXTURE,corrected,LIGHT_FIXTURE,LAMP,LAMP,LIGHT_FIXTURE,LAMP,"Amazon Brand – Ravenna Home Classic Fabric Semi-Flushmount Ceiling Pendant Light Fixture with 3 LED Light Bulbs - 15 x 15 x 11.5 Inches, Dark Bronze",1c/1cf71e6f.jpg
+product_vs_mean,67,B07DBDRMPB,LIGHT_FIXTURE,corrected,LIGHT_FIXTURE,LAMP,LAMP,LIGHT_FIXTURE,LAMP,"Amazon Brand – Ravenna Home Classic Fabric Semi-Flushmount Ceiling Pendant Light Fixture with 3 LED Light Bulbs - 15 x 15 x 11.5 Inches, Dark Bronze",1c/1cf71e6f.jpg
+product_vs_concat,67,B07DBF3V6X,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,SOFA,"Amazon Brand – Ravenna Home Semple Button Tufted Nailhead Trim Accent Chair, 33""W, Linen",57/577340eb.jpg
+concat_vs_best_unimodal,67,B07DM6YVJH,STOOL_SEATING,introduced_error,STOOL_SEATING,STOOL_SEATING,CHAIR,CHAIR,CHAIR,"2L Lifestyle Pierson Air Lift Adjustable Bar Stools Set of 2, Small, Black",1e/1e944310.jpg
+product_vs_concat,67,B07DMHP1ZY,TABLE,corrected,RUG,CHAIR,RUG,TABLE,CHAIR,"2L Lifestyle Harbor Modern Wedge Side End Table,Brown",a4/a430c5e5.jpg
+product_vs_mean,67,B07DMHP1ZY,TABLE,corrected,RUG,CHAIR,RUG,TABLE,CHAIR,"2L Lifestyle Harbor Modern Wedge Side End Table,Brown",a4/a430c5e5.jpg
+product_vs_concat,67,B07FKNCVNN,CHAIR,corrected,RUG,CHAIR,SOFA,CHAIR,SOFA,Amazon Brand - Solimo Capri Two Seater Fabric Recliner (Mocha),56/56059ec0.jpg
+product_vs_mean,67,B07FKNCVNN,CHAIR,corrected,RUG,CHAIR,SOFA,CHAIR,SOFA,Amazon Brand - Solimo Capri Two Seater Fabric Recliner (Mocha),56/56059ec0.jpg
+concat_vs_best_unimodal,67,B07GNF6Q9L,CHAIR,introduced_error,CHAIR,TABLE,TABLE,TABLE,CHAIR,"Pioneer Square Beja Metal Dining Chair with Wood Seat, Set of 2, Coconut White",ff/fff35f66.jpg
+product_vs_mean,67,B07GNF6Q9L,CHAIR,introduced_error,CHAIR,TABLE,TABLE,TABLE,CHAIR,"Pioneer Square Beja Metal Dining Chair with Wood Seat, Set of 2, Coconut White",ff/fff35f66.jpg
+concat_vs_best_unimodal,67,B07HK3RNN7,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Rivet Modern Wood Scandinavian-Inspired Ceiling Pendant Fixture with Light Bulb - 15.25 x 15.25 x 9 Inches, White Metal with Walnut Finish",85/85328d97.jpg
+concat_vs_best_unimodal,67,B07HK3TNDP,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Vintage Indoor Outdoor Flush Mount Ceiling Chandelier Fixture with Light Bulb - 10.6 x 10.6 x 9.24 Inches, Antique Bronze",89/89ee9b66.jpg
+concat_vs_best_unimodal,67,B07HK3YKZF,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Industrial Rustic Single Pendant Chandelier Fixture with Light Bulb - 5.25 x 5.25 x 9.5 Inches, Oil-Rubbed Bronze",17/178103de.jpg
+concat_vs_best_unimodal,67,B07HK67M8R,LIGHT_FIXTURE,corrected,WALL_ART,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Rivet Mid-Century Modern Sputnik Flush-Mount Ceiling Chandelier Fixture with 3 Light Bulbs - 15.75 x 15.75 x 8 Inches, Chrome",99/99840195.jpg
+concat_vs_best_unimodal,67,B07HK8YHTB,LIGHT_FIXTURE,corrected,WALL_ART,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Contemporary Chandelier Light with Bulb, 47.44""H, Gold",20/209f892d.jpg
+concat_vs_best_unimodal,67,B07HKC3RXS,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Modern Glass Hanging Ceiling Pendant Chandelier with Light Bulb - 8.5 x 11 Inch Shade, 84.75 Inch Cord, Brushed Nickel",f0/f0fd7c5e.jpg
+concat_vs_best_unimodal,67,B07HKCJQ4N,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Rivet Modern Wood Scandinavian-Inspired Ceiling Pendant Fixture with Light Bulb - 7 x 7x 10.75 Inches, White Metal with Walnut Finish",c9/c9f9182d.jpg
+concat_vs_best_unimodal,67,B07HKGMC96,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Modern Metal and Glass Hanging Ceiling Pendant Chandelier Fixture with Light Bulb - 13.75 x 13.75 x 14.5 Inches, Bronze",8b/8b8201bb.jpg
+product_vs_concat,67,B07JPDHN5P,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Amazon Brand – Ravenna Home Saxon Reclining Living Room Chair - 42 Inch, Black Leather",9e/9eb70c60.jpg
+product_vs_mean,67,B07JPDHN5P,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Amazon Brand – Ravenna Home Saxon Reclining Living Room Chair - 42 Inch, Black Leather",9e/9eb70c60.jpg
+concat_vs_best_unimodal,67,B07K28N5J5,SOFA,corrected,CHAIR,SOFA,SOFA,SOFA,CHAIR,"Stone & Beam Dove Swatch, Stone & Beam",0b/0badbedb.jpg
+product_vs_mean,67,B07K28N5J5,SOFA,corrected,CHAIR,SOFA,SOFA,SOFA,CHAIR,"Stone & Beam Dove Swatch, Stone & Beam",0b/0badbedb.jpg
+concat_vs_best_unimodal,67,B07K28QG75,CHAIR,introduced_error,CHAIR,TABLE,SOFA,SOFA,SOFA,"Stone & Beam Charcoal Swatch, Stone & Beam",8a/8ae19504.jpg
+concat_vs_best_unimodal,67,B07K2JG974,SOFA,corrected,CHAIR,TABLE,SOFA,SOFA,SOFA,"Stone & Beam Granite Swatch, Stone & Beam",ed/ed746df5.jpg
+concat_vs_best_unimodal,67,B07K2JGF4Q,SOFA,corrected,CHAIR,SOFA,SOFA,SOFA,SOFA,"Charcoal Swatch, Rivet",6d/6d9871eb.jpg
+product_vs_concat,67,B07KR2XGZ2,CHAIR,corrected,SOFA,CHAIR,SOFA,CHAIR,CHAIR,"Deep Teal Swatch, Ravenna Home",7f/7fbed008.jpg
+product_vs_concat,67,B07KR513Q5,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Beige Swatch, Ravenna Home",44/44e8773b.jpg
+product_vs_mean,67,B07KR513Q5,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Beige Swatch, Ravenna Home",44/44e8773b.jpg
+product_vs_concat,67,B07KR7ZF7D,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Light Blue Swatch, Ravenna Home",6d/6d963e04.jpg
+product_vs_mean,67,B07KR7ZF7D,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Light Blue Swatch, Ravenna Home",6d/6d963e04.jpg
+concat_vs_best_unimodal,67,B07KR81GWZ,CHAIR,introduced_error,CHAIR,SOFA,SOFA,SOFA,SOFA,"Linen Swatch, Ravenna Home",2f/2f32d53d.jpg
+product_vs_concat,67,B07KR9GKL1,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Ivory Swatch, Ravenna Home",65/65b75a4d.jpg
+product_vs_mean,67,B07KR9GKL1,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Ivory Swatch, Ravenna Home",65/65b75a4d.jpg
+concat_vs_best_unimodal,67,B07KR9LZ67,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,SOFA,SOFA,"Grey Swatch, Ravenna Home",2c/2c45484d.jpg
+product_vs_concat,67,B07KRB8HBM,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Black Swatch, Ravenna Home",2b/2b8c3618.jpg
+product_vs_mean,67,B07KRB8HBM,CHAIR,introduced_error,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Black Swatch, Ravenna Home",2b/2b8c3618.jpg
+product_vs_concat,67,B07KTKPQGM,SOFA,introduced_error,SOFA,SOFA,SOFA,CHAIR,SOFA,Stone & Beam Andover Andover Right Facing L Shape Sectional,8b/8b59e836.jpg
+product_vs_mean,67,B07KTKPQGM,SOFA,introduced_error,SOFA,SOFA,SOFA,CHAIR,SOFA,Stone & Beam Andover Andover Right Facing L Shape Sectional,8b/8b59e836.jpg
+product_vs_concat,67,B07KTL6NRF,SOFA,introduced_error,SOFA,SOFA,SOFA,CHAIR,SOFA,Stone & Beam Andover Andover Left Facing U Shape Sectional,95/9505161d.jpg
+product_vs_mean,67,B07KTL6NRF,SOFA,introduced_error,SOFA,SOFA,SOFA,CHAIR,SOFA,Stone & Beam Andover Andover Left Facing U Shape Sectional,95/9505161d.jpg
+concat_vs_best_unimodal,67,B07MHMJD1P,TABLE,corrected,SHOES,TABLE,TABLE,TABLE,TABLE,"Amazon Brand – Ravenna Home Moroccan-Pattern Ceramic Garden Stool or Side Table, 16""H, Off-White",55/5559d48a.jpg
+concat_vs_best_unimodal,67,B07MHMSDPL,TABLE,corrected,SHOES,LAMP,TABLE,TABLE,TABLE,"Amazon Brand – Ravenna Home Moroccan-Pattern Ceramic Garden Stool or Side Table, 16""H, Light Blue",c1/c1dddadc.jpg
+concat_vs_best_unimodal,67,B07PY83NQL,LIGHT_FIXTURE,introduced_error,LIGHT_FIXTURE,LAMP,LAMP,LAMP,LAMP,"Amazon Brand – Rivet Modern Steel and Glass Pendant Lamp, 28.5""H - Matte Black",44/44a8f8d5.jpg
+concat_vs_best_unimodal,67,B07Q3WM66Q,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,SOFA,SOFA,AmazonBasics Adjustable 14-Position 41-inch Memory Foam Floor Chair - Navy,4f/4f2ccaf9.jpg
+concat_vs_best_unimodal,67,B07QC9Y53F,LIGHT_FIXTURE,corrected,GROCERY,STOOL_SEATING,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Ravenna Home Casual Flush Mount, 4""H, Brushed Nickel",07/076d3f20.jpg
+concat_vs_best_unimodal,67,B07QGHTCY4,LIGHT_FIXTURE,corrected,SHOES,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Ravenna Home Casual Flush Mount, 3""H, Oil-Rubbed Bronze",24/240c1715.jpg
+concat_vs_best_unimodal,67,B07QHK238C,LAMP,corrected,LIGHT_FIXTURE,LAMP,LAMP,LAMP,LAMP,"Amazon Brand – Stone & Beam Ceramic Table Lamp, 18""H, Crackle Dark Blue",90/906241b0.jpg
+concat_vs_best_unimodal,67,B07QJKFLS4,LIGHT_FIXTURE,corrected,SHOES,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Ravenna Home Classic Wall Sconce Light, 9""H, Dark Bronze",46/46e7a634.jpg
+concat_vs_best_unimodal,67,B07RM4LP6J,GROCERY,corrected,WALL_ART,GROCERY,GROCERY,GROCERY,GROCERY,"Whole Foods Market, Ultrasonic Diffuser, Kanso",db/dbda55e1.jpg
+concat_vs_best_unimodal,67,B07YBHC881,TABLE,corrected,CHAIR,TABLE,TABLE,TABLE,TABLE,AmazonBasics Kid Table Set with Dry Erasable Table Top,6a/6af687d0.jpg
+concat_vs_best_unimodal,67,B082DN26GC,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Rivet 2-Light Plug-In Wall Sconce with Glossy White Shades, LED Bulbs Included, 24""H, Antique Brass",b5/b537a5b4.jpg
+concat_vs_best_unimodal,67,B082NL38M7,CHAIR,corrected,STOOL_SEATING,SOFA,CHAIR,CHAIR,CHAIR,"Rivet Mid-Century Leather Swivel Chair, 23.6""W, Brown (Renewed)",d1/d1bcb699.jpg
+concat_vs_best_unimodal,67,B084MLZCXZ,TABLE,corrected,SOFA,TABLE,TABLE,TABLE,TABLE,"Amazon Brand – Ravenna Home Classic Coffee Table with Storage Drawers, 42""W, Blue",55/55f573b7.jpg
+concat_vs_best_unimodal,67,B0853PBGCD,LIGHT_FIXTURE,corrected,GROCERY,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"AmazonBasics Waterproof LED Solar-powered Outdoor Security Light with Motion Sensor and 2 Adjustable Heads, Wide Angle Illumination, 1500 Lumen",fd/fd9f64be.jpg
+concat_vs_best_unimodal,67,B085559VGM,CHAIR,corrected,STOOL_SEATING,CHAIR,CHAIR,CHAIR,CHAIR,"Amazon Brand - Rivet Alva Modern Curved-Back Plastic Dining Chair, 23.2""W, Nude Pink",5c/5cc0501a.jpg
+concat_vs_best_unimodal,67,B0857JZKYB,CHAIR,introduced_error,CHAIR,STOOL_SEATING,STOOL_SEATING,CHAIR,STOOL_SEATING,"Amazon Brand – Stone & Beam Birch Wishbone Counter-Height Barstool, 35.5""H, Natural",60/60716d39.jpg
+product_vs_concat,67,B0857JZKYB,CHAIR,corrected,CHAIR,STOOL_SEATING,STOOL_SEATING,CHAIR,STOOL_SEATING,"Amazon Brand – Stone & Beam Birch Wishbone Counter-Height Barstool, 35.5""H, Natural",60/60716d39.jpg
+product_vs_mean,67,B0857JZKYB,CHAIR,corrected,CHAIR,STOOL_SEATING,STOOL_SEATING,CHAIR,STOOL_SEATING,"Amazon Brand – Stone & Beam Birch Wishbone Counter-Height Barstool, 35.5""H, Natural",60/60716d39.jpg
+concat_vs_best_unimodal,69,B000H7CYAA,CHAIR,corrected,TABLE,CHAIR,CHAIR,CHAIR,CHAIR,Strathwood Teak Chaise Lounge,81/8172a19f.jpg
+concat_vs_best_unimodal,69,B000MFFCDI,CHAIR,corrected,SHOES,CHAIR,CHAIR,CHAIR,CHAIR,Strathwood Deluxe Anti-Gravity Adjustable Recliner,23/23ffa119.jpg
+concat_vs_best_unimodal,69,B000Y46ZRO,CHAIR,corrected,RUG,TABLE,CHAIR,CHAIR,CHAIR,Strathwood St. Thomas Cast Aluminum Deep Seating Collection,90/900ac602.jpg
+concat_vs_best_unimodal,69,B0011N17IY,STOOL_SEATING,corrected,TABLE,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,"Pinzon Ellington 26 inch Stool, Dark Brown Vinyl, Java",d7/d7a14cff.jpg
+concat_vs_best_unimodal,69,B001BQAMNW,CHAIR,introduced_error,CHAIR,CHAIR,TABLE,CHAIR,CHAIR,"Pinzon Murdoch Birch and Vinyl Dining Chair, Set of 2",3b/3b82c259.jpg
+product_vs_concat,69,B001BQAMNW,CHAIR,corrected,CHAIR,CHAIR,TABLE,CHAIR,CHAIR,"Pinzon Murdoch Birch and Vinyl Dining Chair, Set of 2",3b/3b82c259.jpg
+concat_vs_best_unimodal,69,B001CD1GGG,LAMP,corrected,CHAIR,LAMP,LAMP,CHAIR,CHAIR,Pinzon Polished Nickel Orb Floor Lamp with Black Shade,6d/6d366f9c.jpg
+product_vs_concat,69,B001CD1GGG,LAMP,introduced_error,CHAIR,LAMP,LAMP,CHAIR,CHAIR,Pinzon Polished Nickel Orb Floor Lamp with Black Shade,6d/6d366f9c.jpg
+product_vs_concat,69,B004C046UO,CHAIR,corrected,TABLE,CHAIR,TABLE,CHAIR,CHAIR,Strathwood Basics Chaise Lounge Chair with Textilene Fabric,85/85ae0ca6.jpg
+product_vs_concat,69,B008U4QERG,CHAIR,corrected,TABLE,CHAIR,TABLE,CHAIR,TABLE,"Strathwood Rhodes Dining Side Chair, Set of 2",e7/e7eb0421.jpg
+product_vs_mean,69,B008U4QERG,CHAIR,corrected,TABLE,CHAIR,TABLE,CHAIR,TABLE,"Strathwood Rhodes Dining Side Chair, Set of 2",e7/e7eb0421.jpg
+concat_vs_best_unimodal,69,B008U4QK1G,SOFA,corrected,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,Strathwood Rhodes Deep Seat Loveseat,7b/7b787fd8.jpg
+product_vs_concat,69,B008U4QK1G,SOFA,introduced_error,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,Strathwood Rhodes Deep Seat Loveseat,7b/7b787fd8.jpg
+concat_vs_best_unimodal,69,B01MRBH2CY,SHOES,corrected,CHAIR,SHOES,SHOES,SHOES,SHOES,"Amazon Brand - The Fix Women's Cantu Ruffle Ankle Wrap Dress Sandal, Mushroom, 11 B US",1a/1ab76f09.jpg
+concat_vs_best_unimodal,69,B01MSCV0FF,SHOES,corrected,CHAIR,SHOES,SHOES,SHOES,SHOES,"Amazon Brand - The Fix Women's Cantu Ruffle Ankle Wrap Dress Sandal, Black, 8.5 B US",6f/6f6a171b.jpg
+concat_vs_best_unimodal,69,B01MSCV4DI,SHOES,corrected,CHAIR,SHOES,SHOES,SHOES,SHOES,"Amazon Brand - The Fix Women's Cantu Ruffle Ankle Wrap Dress Sandal, Lavender, 11 B US",66/6649b70d.jpg
+product_vs_concat,69,B0719STM26,RUG,corrected,GROCERY,RUG,WALL_ART,RUG,WALL_ART,"nuLOOM Rikki Braided Border Jute Area Rug, 8' Round, Off-white",ac/ac89c938.jpg
+product_vs_mean,69,B0719STM26,RUG,corrected,GROCERY,RUG,WALL_ART,RUG,WALL_ART,"nuLOOM Rikki Braided Border Jute Area Rug, 8' Round, Off-white",ac/ac89c938.jpg
+product_vs_concat,69,B0719STM6D,RUG,corrected,WALL_ART,RUG,WALL_ART,RUG,WALL_ART,"Amazon Brand – Stone & Beam Modern Dusk Wool Rug, 8' x 10', Tan",a8/a8f94828.jpg
+product_vs_mean,69,B0719STM6D,RUG,corrected,WALL_ART,RUG,WALL_ART,RUG,WALL_ART,"Amazon Brand – Stone & Beam Modern Dusk Wool Rug, 8' x 10', Tan",a8/a8f94828.jpg
+concat_vs_best_unimodal,69,B071NZ281W,LIGHT_FIXTURE,introduced_error,LIGHT_FIXTURE,LAMP,LAMP,LIGHT_FIXTURE,LAMP,"Amazon Brand – Stone & Beam Modern Farmhouse Glass Cylinder Pendant Light Fixture With Light Bulb - 4.75 Inch Shade, 10 - 58 Inch Cord, Oil-Rubbed Bronze",b5/b5f9428a.jpg
+product_vs_concat,69,B071NZ281W,LIGHT_FIXTURE,corrected,LIGHT_FIXTURE,LAMP,LAMP,LIGHT_FIXTURE,LAMP,"Amazon Brand – Stone & Beam Modern Farmhouse Glass Cylinder Pendant Light Fixture With Light Bulb - 4.75 Inch Shade, 10 - 58 Inch Cord, Oil-Rubbed Bronze",b5/b5f9428a.jpg
+product_vs_mean,69,B071NZ281W,LIGHT_FIXTURE,corrected,LIGHT_FIXTURE,LAMP,LAMP,LIGHT_FIXTURE,LAMP,"Amazon Brand – Stone & Beam Modern Farmhouse Glass Cylinder Pendant Light Fixture With Light Bulb - 4.75 Inch Shade, 10 - 58 Inch Cord, Oil-Rubbed Bronze",b5/b5f9428a.jpg
+concat_vs_best_unimodal,69,B072Y2MRY2,STOOL_SEATING,corrected,TABLE,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,CHAIR,AmazonBasics Multi-Purpose Drafting Spa Bar Stool with Wheels - Black,b3/b3566754.jpg
+product_vs_mean,69,B072Y2MRY2,STOOL_SEATING,corrected,TABLE,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,CHAIR,AmazonBasics Multi-Purpose Drafting Spa Bar Stool with Wheels - Black,b3/b3566754.jpg
+product_vs_concat,69,B0735V4DZZ,RUG,corrected,WALL_ART,RUG,WALL_ART,RUG,WALL_ART,"Amazon Brand – Rivet Sunset Textured Geo Pattern Wool Runner Rug, 2'6"" x 8', Pink",f8/f8513018.jpg
+product_vs_mean,69,B0735V4DZZ,RUG,corrected,WALL_ART,RUG,WALL_ART,RUG,WALL_ART,"Amazon Brand – Rivet Sunset Textured Geo Pattern Wool Runner Rug, 2'6"" x 8', Pink",f8/f8513018.jpg
+concat_vs_best_unimodal,69,B0735WFBLK,RUG,corrected,TABLE,RUG,RUG,RUG,RUG,"Amazon Brand – Stone & Beam New England Tassled Wool Farmhouse Area Rug, 8 x 10 Foot, Blue and Cream",18/1865558d.jpg
+concat_vs_best_unimodal,69,B073G5SWGP,GROCERY,corrected,SHOES,GROCERY,GROCERY,GROCERY,GROCERY,"Creamy Ginger Snap Flavored Cookie Spread, 12 oz",ed/ed578883.jpg
+concat_vs_best_unimodal,69,B073P17T67,WALL_ART,introduced_error,WALL_ART,WALL_ART,LIGHT_FIXTURE,WALL_ART,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Modern Black and White Photo of Flatiron Building, Black Frame, 18"" x 26""",ca/ca96d86a.jpg
+product_vs_concat,69,B073P17T67,WALL_ART,corrected,WALL_ART,WALL_ART,LIGHT_FIXTURE,WALL_ART,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Modern Black and White Photo of Flatiron Building, Black Frame, 18"" x 26""",ca/ca96d86a.jpg
+product_vs_mean,69,B073P17T67,WALL_ART,corrected,WALL_ART,WALL_ART,LIGHT_FIXTURE,WALL_ART,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Modern Black and White Photo of Flatiron Building, Black Frame, 18"" x 26""",ca/ca96d86a.jpg
+product_vs_concat,69,B073P1H6CN,WALL_ART,introduced_error,WALL_ART,WALL_ART,WALL_ART,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Modern Black and White Photo of Flatiron Building, Black Frame, 38"" x 26""",96/9644e856.jpg
+concat_vs_best_unimodal,69,B073P1N48F,WALL_ART,corrected,GROCERY,WALL_ART,WALL_ART,WALL_ART,WALL_ART,"Amazon Brand – Rivet Black and White Print of 1892 Bulb in Black Frame, 15"" x 18""",33/338c2e48.jpg
+concat_vs_best_unimodal,69,B074MGFZG8,GROCERY,corrected,WALL_ART,GROCERY,GROCERY,GROCERY,GROCERY,"365 Everyday Value, 100% Recycled Facial Tissue, 95 Count",7f/7f205917.jpg
+product_vs_concat,69,B075WZBTGZ,SOFA,introduced_error,SOFA,CHAIR,SOFA,CHAIR,CHAIR,"Tweed Swatch, Stone & Beam",da/da6b6bdf.jpg
+concat_vs_best_unimodal,69,B075X2YJHZ,LAMP,corrected,LIGHT_FIXTURE,LAMP,LAMP,LAMP,LAMP,"Amazon Brand – Stone & Beam Vintage Industrial Spotlight Tripod Floor Lamp With LED Light Bulb - 25.5 x 25.5 x 60 Inches, Black",6b/6bcc53d0.jpg
+concat_vs_best_unimodal,69,B075X342T5,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Stone & Beam Westport Modern Nailhead Upholstered Accent Arm Chair, 36""W, Stone Brown",e0/e0f6a45f.jpg
+product_vs_concat,69,B075X342T5,CHAIR,corrected,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Stone & Beam Westport Modern Nailhead Upholstered Accent Arm Chair, 36""W, Stone Brown",e0/e0f6a45f.jpg
+product_vs_concat,69,B075X4WBLM,SOFA,corrected,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Amazon Brand – Stone & Beam St. Cloud ModernArmless Straight Back Settee, 49""W, Tan",89/894f14a1.jpg
+product_vs_mean,69,B075X4WBLM,SOFA,corrected,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Amazon Brand – Stone & Beam St. Cloud ModernArmless Straight Back Settee, 49""W, Tan",89/894f14a1.jpg
+product_vs_concat,69,B075YP38DX,CHAIR,corrected,STOOL_SEATING,CHAIR,STOOL_SEATING,CHAIR,STOOL_SEATING,"Amazon Brand – Rivet Tina Mid-Century Modern Curved Back Kitchen Dining Chairs, 25""W x 36""H, Ash Grey, Set of 2",d6/d6826e7f.jpg
+product_vs_mean,69,B075YP38DX,CHAIR,corrected,STOOL_SEATING,CHAIR,STOOL_SEATING,CHAIR,STOOL_SEATING,"Amazon Brand – Rivet Tina Mid-Century Modern Curved Back Kitchen Dining Chairs, 25""W x 36""H, Ash Grey, Set of 2",d6/d6826e7f.jpg
+concat_vs_best_unimodal,69,B075YPTF1L,STOOL_SEATING,corrected,TABLE,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,"Amazon Brand – Rivet Modern Industrial Wood and Metal Kitchen Counter Bar Stool, 25.6""H, Oak, Black",be/beb28641.jpg
+concat_vs_best_unimodal,69,B075YV7SQY,CHAIR,corrected,STOOL_SEATING,CHAIR,CHAIR,CHAIR,CHAIR,"Amazon Brand – Rivet Mid-Century Modern Curved Back Accent Dining Room Chair, 22,8""W, Light Grey",a3/a3e705af.jpg
+concat_vs_best_unimodal,69,B075ZV5STV,SOFA,corrected,CHAIR,CHAIR,SOFA,SOFA,CHAIR,"Stone & Beam Denim Swatch, Stone & Beam",d0/d08e3548.jpg
+product_vs_mean,69,B075ZV5STV,SOFA,corrected,CHAIR,CHAIR,SOFA,SOFA,CHAIR,"Stone & Beam Denim Swatch, Stone & Beam",d0/d08e3548.jpg
+concat_vs_best_unimodal,69,B075ZVKS8L,SOFA,corrected,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Stone & Beam Hemp Swatch, Stone & Beam",f7/f720381b.jpg
+product_vs_concat,69,B075ZVKS8L,SOFA,introduced_error,CHAIR,CHAIR,SOFA,CHAIR,CHAIR,"Stone & Beam Hemp Swatch, Stone & Beam",f7/f720381b.jpg
+concat_vs_best_unimodal,69,B07B4H26MQ,SOFA,corrected,CHAIR,CHAIR,SOFA,SOFA,SOFA,"Amazon Brand – Rivet Kaden Mid-Century Modern Adjustable Headrest Leather Loveseat Sofa, 61.8""W, Black Leather",0f/0f253c77.jpg
+concat_vs_best_unimodal,69,B07B4SMLML,RUG,corrected,TABLE,RUG,RUG,RUG,RUG,"Amazon Brand – Stone & Beam Casual Plaid Area Rug, 8 x 10 Foot, Flatweave, Light Grey, Beige",22/22cb4ba6.jpg
+concat_vs_best_unimodal,69,B07B4ZXMCK,RUG,corrected,CHAIR,RUG,RUG,CHAIR,CHAIR,"Amazon Brand – Stone & Beam Casual Plaid Runner Rug, 2' 6"" x 8', Flatweave, Beige, Brown, Orange",a2/a2e14887.jpg
+product_vs_concat,69,B07B4ZXMCK,RUG,introduced_error,CHAIR,RUG,RUG,CHAIR,CHAIR,"Amazon Brand – Stone & Beam Casual Plaid Runner Rug, 2' 6"" x 8', Flatweave, Beige, Brown, Orange",a2/a2e14887.jpg
+product_vs_concat,69,B07B51946F,LAMP,corrected,LIGHT_FIXTURE,LAMP,TABLE,LAMP,TABLE,"Amazon Brand – Rivet Mid Century Modern Industrial Fan Table Desk Lamp With 3 Edison Light Bulbs - 16.5 x 8 x 17.25 Inch, Wood Finish",d2/d2474d2e.jpg
+product_vs_mean,69,B07B51946F,LAMP,corrected,LIGHT_FIXTURE,LAMP,TABLE,LAMP,TABLE,"Amazon Brand – Rivet Mid Century Modern Industrial Fan Table Desk Lamp With 3 Edison Light Bulbs - 16.5 x 8 x 17.25 Inch, Wood Finish",d2/d2474d2e.jpg
+concat_vs_best_unimodal,69,B07B7B21QY,STOOL_SEATING,corrected,CHAIR,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,STOOL_SEATING,"Amazon Brand – Stone & Beam Modern Farmhouse Kitchen Counter-Height Wood Stools, Set of 2, 40.5""H, Distressed Grey",a4/a4a5f029.jpg
+product_vs_concat,69,B07CTPR6YQ,SOFA,introduced_error,SOFA,CHAIR,SOFA,CHAIR,CHAIR,"Rivet Blue Eclipse Swatch, Rivet",88/88683142.jpg
+concat_vs_best_unimodal,69,B07DM6YVJH,STOOL_SEATING,introduced_error,STOOL_SEATING,STOOL_SEATING,CHAIR,CHAIR,CHAIR,"2L Lifestyle Pierson Air Lift Adjustable Bar Stools Set of 2, Small, Black",1e/1e944310.jpg
+product_vs_concat,69,B07FKKC81K,CHAIR,corrected,RUG,CHAIR,SOFA,CHAIR,CHAIR,Amazon Brand - Solimo Musca Three Seater Fabric Recliner (Chocolate),16/16a5879a.jpg
+concat_vs_best_unimodal,69,B07FKNCVNN,CHAIR,corrected,RUG,CHAIR,CHAIR,CHAIR,CHAIR,Amazon Brand - Solimo Capri Two Seater Fabric Recliner (Mocha),56/56059ec0.jpg
+concat_vs_best_unimodal,69,B07GNF6Q9L,CHAIR,introduced_error,CHAIR,TABLE,TABLE,CHAIR,CHAIR,"Pioneer Square Beja Metal Dining Chair with Wood Seat, Set of 2, Coconut White",ff/fff35f66.jpg
+product_vs_concat,69,B07GNF6Q9L,CHAIR,corrected,CHAIR,TABLE,TABLE,CHAIR,CHAIR,"Pioneer Square Beja Metal Dining Chair with Wood Seat, Set of 2, Coconut White",ff/fff35f66.jpg
+concat_vs_best_unimodal,69,B07GXT9HXN,STOOL_SEATING,corrected,LAMP,STOOL_SEATING,STOOL_SEATING,LIGHT_FIXTURE,LIGHT_FIXTURE,"AmazonBasics Adjustable Activity Office Tilt Stool, Black",fb/fbab287e.jpg
+product_vs_concat,69,B07GXT9HXN,STOOL_SEATING,introduced_error,LAMP,STOOL_SEATING,STOOL_SEATING,LIGHT_FIXTURE,LIGHT_FIXTURE,"AmazonBasics Adjustable Activity Office Tilt Stool, Black",fb/fbab287e.jpg
+concat_vs_best_unimodal,69,B07HK3TNDP,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Vintage Indoor Outdoor Flush Mount Ceiling Chandelier Fixture with Light Bulb - 10.6 x 10.6 x 9.24 Inches, Antique Bronze",89/89ee9b66.jpg
+concat_vs_best_unimodal,69,B07HK3YKZF,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Industrial Rustic Single Pendant Chandelier Fixture with Light Bulb - 5.25 x 5.25 x 9.5 Inches, Oil-Rubbed Bronze",17/178103de.jpg
+concat_vs_best_unimodal,69,B07HK8YHTB,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Contemporary Chandelier Light with Bulb, 47.44""H, Gold",20/209f892d.jpg
+concat_vs_best_unimodal,69,B07HKC3RXS,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Modern Glass Hanging Ceiling Pendant Chandelier with Light Bulb - 8.5 x 11 Inch Shade, 84.75 Inch Cord, Brushed Nickel",f0/f0fd7c5e.jpg
+concat_vs_best_unimodal,69,B07HKCJQ4N,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Rivet Modern Wood Scandinavian-Inspired Ceiling Pendant Fixture with Light Bulb - 7 x 7x 10.75 Inches, White Metal with Walnut Finish",c9/c9f9182d.jpg
+concat_vs_best_unimodal,69,B07HKGMC96,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Modern Metal and Glass Hanging Ceiling Pendant Chandelier Fixture with Light Bulb - 13.75 x 13.75 x 14.5 Inches, Bronze",8b/8b8201bb.jpg
+product_vs_concat,69,B07HZ4XHMX,SOFA,corrected,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Amazon Brand – Stone & Beam Carrigan Casual Loveseat, 68""W, Navy",f4/f4020c27.jpg
+product_vs_mean,69,B07HZ4XHMX,SOFA,corrected,CHAIR,CHAIR,CHAIR,SOFA,CHAIR,"Amazon Brand – Stone & Beam Carrigan Casual Loveseat, 68""W, Navy",f4/f4020c27.jpg
+concat_vs_best_unimodal,69,B07JQKSDWW,SOFA,corrected,CHAIR,CHAIR,SOFA,SOFA,SOFA,"Amazon Brand – Ravenna Home Saxon Loveseat Recliner Sofa - 40 Inch, Black Leather",7a/7acc0232.jpg
+concat_vs_best_unimodal,69,B07K28QG75,CHAIR,introduced_error,CHAIR,TABLE,SOFA,CHAIR,CHAIR,"Stone & Beam Charcoal Swatch, Stone & Beam",8a/8ae19504.jpg
+product_vs_concat,69,B07K28QG75,CHAIR,corrected,CHAIR,TABLE,SOFA,CHAIR,CHAIR,"Stone & Beam Charcoal Swatch, Stone & Beam",8a/8ae19504.jpg
+product_vs_concat,69,B07K2JG96F,CHAIR,corrected,SOFA,TABLE,SOFA,CHAIR,CHAIR,"Stone & Beam Alloy Swatch, Stone & Beam",c0/c0388445.jpg
+concat_vs_best_unimodal,69,B07K2JGF4Q,SOFA,corrected,CHAIR,SOFA,SOFA,CHAIR,CHAIR,"Charcoal Swatch, Rivet",6d/6d9871eb.jpg
+product_vs_concat,69,B07K2JGF4Q,SOFA,introduced_error,CHAIR,SOFA,SOFA,CHAIR,CHAIR,"Charcoal Swatch, Rivet",6d/6d9871eb.jpg
+concat_vs_best_unimodal,69,B07KR7ZF7D,CHAIR,corrected,SOFA,CHAIR,CHAIR,CHAIR,CHAIR,"Light Blue Swatch, Ravenna Home",6d/6d963e04.jpg
+concat_vs_best_unimodal,69,B07KR81GWZ,CHAIR,corrected,SOFA,CHAIR,CHAIR,CHAIR,CHAIR,"Linen Swatch, Ravenna Home",2f/2f32d53d.jpg
+product_vs_concat,69,B07KR89SZ1,CHAIR,corrected,WALL_ART,CHAIR,WALL_ART,CHAIR,WALL_ART,"Arrow Swatch, Ravenna Home",3d/3db38872.jpg
+product_vs_mean,69,B07KR89SZ1,CHAIR,corrected,WALL_ART,CHAIR,WALL_ART,CHAIR,WALL_ART,"Arrow Swatch, Ravenna Home",3d/3db38872.jpg
+concat_vs_best_unimodal,69,B07KR9GKL1,CHAIR,corrected,SOFA,CHAIR,CHAIR,CHAIR,CHAIR,"Ivory Swatch, Ravenna Home",65/65b75a4d.jpg
+concat_vs_best_unimodal,69,B07KR9LZ67,CHAIR,corrected,SOFA,CHAIR,CHAIR,CHAIR,CHAIR,"Grey Swatch, Ravenna Home",2c/2c45484d.jpg
+concat_vs_best_unimodal,69,B07KRBDTVQ,CHAIR,corrected,SOFA,CHAIR,CHAIR,CHAIR,CHAIR,"Denim Blue Swatch, Ravenna Home",05/05f347b2.jpg
+product_vs_concat,69,B07KTKJXCR,SOFA,introduced_error,SOFA,SOFA,SOFA,CHAIR,SOFA,Stone & Beam Andover Andover Right Facing U Shape Sectional,60/607f59df.jpg
+product_vs_mean,69,B07KTKJXCR,SOFA,introduced_error,SOFA,SOFA,SOFA,CHAIR,SOFA,Stone & Beam Andover Andover Right Facing U Shape Sectional,60/607f59df.jpg
+concat_vs_best_unimodal,69,B07KTKPQGM,SOFA,introduced_error,SOFA,SOFA,CHAIR,CHAIR,CHAIR,Stone & Beam Andover Andover Right Facing L Shape Sectional,8b/8b59e836.jpg
+concat_vs_best_unimodal,69,B07KTL6NRF,SOFA,introduced_error,SOFA,CHAIR,CHAIR,CHAIR,CHAIR,Stone & Beam Andover Andover Left Facing U Shape Sectional,95/9505161d.jpg
+concat_vs_best_unimodal,69,B07L8ZPH4K,SHOES,corrected,GROCERY,SHOES,SHOES,SHOES,SHOES,"The Drop Women's Valencia Pointed Toe Mule Sandal, Silver, 8.5",21/219d6534.jpg
+concat_vs_best_unimodal,69,B07PBZ3VJ3,SOFA,introduced_error,SOFA,CHAIR,CHAIR,CHAIR,CHAIR,"Amazon Brand – Stone & Beam Kristin Mid-Century Wood-Framed Sleeper Armchair, 55.5""W, Charcoal",5d/5d4e087c.jpg
+product_vs_concat,69,B07PBZL4BX,SOFA,introduced_error,SOFA,CHAIR,SOFA,CHAIR,SOFA,"Amazon Brand – Stone & Beam Kristin Mid-Century Wood-Framed Sleeper Armchair, 55.5""W, Azure",21/217a8675.jpg
+product_vs_mean,69,B07PBZL4BX,SOFA,introduced_error,SOFA,CHAIR,SOFA,CHAIR,SOFA,"Amazon Brand – Stone & Beam Kristin Mid-Century Wood-Framed Sleeper Armchair, 55.5""W, Azure",21/217a8675.jpg
+concat_vs_best_unimodal,69,B07PY83NQL,LIGHT_FIXTURE,introduced_error,LIGHT_FIXTURE,LAMP,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Rivet Modern Steel and Glass Pendant Lamp, 28.5""H - Matte Black",44/44a8f8d5.jpg
+product_vs_concat,69,B07PY83NQL,LIGHT_FIXTURE,corrected,LIGHT_FIXTURE,LAMP,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Rivet Modern Steel and Glass Pendant Lamp, 28.5""H - Matte Black",44/44a8f8d5.jpg
+concat_vs_best_unimodal,69,B07Q3WM66Q,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,SOFA,CHAIR,AmazonBasics Adjustable 14-Position 41-inch Memory Foam Floor Chair - Navy,4f/4f2ccaf9.jpg
+product_vs_mean,69,B07Q3WM66Q,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,SOFA,CHAIR,AmazonBasics Adjustable 14-Position 41-inch Memory Foam Floor Chair - Navy,4f/4f2ccaf9.jpg
+concat_vs_best_unimodal,69,B07QGHTCY4,LIGHT_FIXTURE,corrected,TABLE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Ravenna Home Casual Flush Mount, 3""H, Oil-Rubbed Bronze",24/240c1715.jpg
+concat_vs_best_unimodal,69,B07QHK238C,LAMP,corrected,LIGHT_FIXTURE,LAMP,LAMP,LAMP,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Ceramic Table Lamp, 18""H, Crackle Dark Blue",90/906241b0.jpg
+product_vs_mean,69,B07QHK238C,LAMP,corrected,LIGHT_FIXTURE,LAMP,LAMP,LAMP,LIGHT_FIXTURE,"Amazon Brand – Stone & Beam Ceramic Table Lamp, 18""H, Crackle Dark Blue",90/906241b0.jpg
+concat_vs_best_unimodal,69,B07QJKFLS4,LIGHT_FIXTURE,corrected,SHOES,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Ravenna Home Classic Wall Sconce Light, 9""H, Dark Bronze",46/46e7a634.jpg
+product_vs_mean,69,B07YBHC881,TABLE,corrected,TABLE,LAMP,TABLE,TABLE,CHAIR,AmazonBasics Kid Table Set with Dry Erasable Table Top,6a/6af687d0.jpg
+concat_vs_best_unimodal,69,B0824F9LJN,LAMP,corrected,WALL_ART,LAMP,LAMP,CHAIR,CHAIR,"Amazon Brand – Ravenna Home Contemporary Mini Glass Accent Table Lamp, LED Bulb Included, 9.75""H, Tortoiseshell",dc/dc813b5f.jpg
+product_vs_concat,69,B0824F9LJN,LAMP,introduced_error,WALL_ART,LAMP,LAMP,CHAIR,CHAIR,"Amazon Brand – Ravenna Home Contemporary Mini Glass Accent Table Lamp, LED Bulb Included, 9.75""H, Tortoiseshell",dc/dc813b5f.jpg
+concat_vs_best_unimodal,69,B082DN26GC,LIGHT_FIXTURE,corrected,LAMP,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"Amazon Brand – Rivet 2-Light Plug-In Wall Sconce with Glossy White Shades, LED Bulbs Included, 24""H, Antique Brass",b5/b537a5b4.jpg
+concat_vs_best_unimodal,69,B082NL38M7,CHAIR,corrected,STOOL_SEATING,SOFA,CHAIR,CHAIR,CHAIR,"Rivet Mid-Century Leather Swivel Chair, 23.6""W, Brown (Renewed)",d1/d1bcb699.jpg
+concat_vs_best_unimodal,69,B0853PBGCD,LIGHT_FIXTURE,corrected,GROCERY,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,LIGHT_FIXTURE,"AmazonBasics Waterproof LED Solar-powered Outdoor Security Light with Motion Sensor and 2 Adjustable Heads, Wide Angle Illumination, 1500 Lumen",fd/fd9f64be.jpg
+concat_vs_best_unimodal,69,B085559VGM,CHAIR,introduced_error,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"Amazon Brand - Rivet Alva Modern Curved-Back Plastic Dining Chair, 23.2""W, Nude Pink",5c/5cc0501a.jpg
+product_vs_concat,69,B085559VGM,CHAIR,corrected,CHAIR,CHAIR,STOOL_SEATING,CHAIR,CHAIR,"Amazon Brand - Rivet Alva Modern Curved-Back Plastic Dining Chair, 23.2""W, Nude Pink",5c/5cc0501a.jpg
+concat_vs_best_unimodal,69,B0857JZKYB,CHAIR,introduced_error,CHAIR,STOOL_SEATING,STOOL_SEATING,CHAIR,STOOL_SEATING,"Amazon Brand – Stone & Beam Birch Wishbone Counter-Height Barstool, 35.5""H, Natural",60/60716d39.jpg
+product_vs_concat,69,B0857JZKYB,CHAIR,corrected,CHAIR,STOOL_SEATING,STOOL_SEATING,CHAIR,STOOL_SEATING,"Amazon Brand – Stone & Beam Birch Wishbone Counter-Height Barstool, 35.5""H, Natural",60/60716d39.jpg
+product_vs_mean,69,B0857JZKYB,CHAIR,corrected,CHAIR,STOOL_SEATING,STOOL_SEATING,CHAIR,STOOL_SEATING,"Amazon Brand – Stone & Beam Birch Wishbone Counter-Height Barstool, 35.5""H, Natural",60/60716d39.jpg
+concat_vs_best_unimodal,69,B085FHVGWV,CHAIR,introduced_error,CHAIR,CHAIR,SOFA,SOFA,SOFA,"Amazon Brand – Ravenna Home Recliner Chair, 37""W, Beige",7a/7a542a9f.jpg
+product_vs_concat,69,B08FC1CDJX,CHAIR,corrected,GROCERY,CHAIR,SOFA,CHAIR,CHAIR,AmazonBasics Classic Linen Fabric Guest Chair with Metal Frame - Black (Renewed),a2/a227685c.jpg

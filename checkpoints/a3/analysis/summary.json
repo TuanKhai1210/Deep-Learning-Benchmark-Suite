@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "manifest_sha256": "9742854841e0b0d1afe752dc080a990707b47ba82a109a0180b5abb90a158d1a",
+  "comparison_sha256": "efd6de5d1382ddd7837a2f53a84621c1cc89198c7e7afeb40a7a1ac90e001838",
+  "seeds": [
+    69420,
+    67,
+    69
+  ],
+  "training_device": "cuda",
+  "test_device": "cpu",
+  "distributed": true,
+  "unimodal_reference": {
+    "model": "image-only",
+    "mean_validation_macro_f1": {
+      "image-only": 0.9138838563442455,
+      "title-only": 0.8685438692570032
+    }
+  },
+  "by_model": {
+    "image-only": {
+      "validation_macro_f1": {
+        "mean": 0.9138838563442455,
+        "sample_sd": 0.0033234438339648487
+      },
+      "test_macro_f1": {
+        "mean": 0.906854481687443,
+        "sample_sd": 0.0039046731302555173
+      },
+      "test_accuracy": {
+        "mean": 0.9201356768608093,
+        "sample_sd": 0.0023280545313939414
+      },
+      "cached_test_seconds": {
+        "mean": 0.03249195833336671,
+        "sample_sd": 0.04052728168284334
+      },
+      "cached_test_samples_per_second": {
+        "mean": 83829.22858166943,
+        "sample_sd": 60844.459332069135
+      }
+    },
+    "title-only": {
+      "validation_macro_f1": {
+        "mean": 0.8685438692570032,
+        "sample_sd": 0.009204845065586796
+      },
+      "test_macro_f1": {
+        "mean": 0.8772775554882444,
+        "sample_sd": 0.011088191770106068
+      },
+      "test_accuracy": {
+        "mean": 0.8886833190917969,
+        "sample_sd": 0.008082253695321867
+      },
+      "cached_test_seconds": {
+        "mean": 0.01428669333332285,
+        "sample_sd": 0.004233721479869363
+      },
+      "cached_test_samples_per_second": {
+        "mean": 79909.22413821916,
+        "sample_sd": 21691.435871965412
+      }
+    },
+    "concat": {
+      "validation_macro_f1": {
+        "mean": 0.9492343965511688,
+        "sample_sd": 0.0018271515102320883
+      },
+      "test_macro_f1": {
+        "mean": 0.9437772455674311,
+        "sample_sd": 0.004045173294422715
+      },
+      "test_accuracy": {
+        "mean": 0.9472710490226746,
+        "sample_sd": 0.003204515997584936
+      },
+      "cached_test_seconds": {
+        "mean": 0.015633414333327284,
+        "sample_sd": 0.0005092347641198394
+      },
+      "cached_test_samples_per_second": {
+        "mean": 69194.91228086795,
+        "sample_sd": 2217.3376782338155
+      }
+    },
+    "product": {
+      "validation_macro_f1": {
+        "mean": 0.9504833808487282,
+        "sample_sd": 0.002904880227415306
+      },
+      "test_macro_f1": {
+        "mean": 0.952054945499914,
+        "sample_sd": 0.008494796442470488
+      },
+      "test_accuracy": {
+        "mean": 0.9525130987167358,
+        "sample_sd": 0.008984782648453062
+      },
+      "cached_test_seconds": {
+        "mean": 0.021297154666664635,
+        "sample_sd": 0.009456595531625043
+      },
+      "cached_test_samples_per_second": {
+        "mean": 56688.92184003909,
+        "sample_sd": 20035.764186291057
+      }
+    },
+    "mean-ablation": {
+      "validation_macro_f1": {
+        "mean": 0.9473751208101147,
+        "sample_sd": 0.004099801140670686
+      },
+      "test_macro_f1": {
+        "mean": 0.9419694132773091,
+        "sample_sd": 0.0010500617042500874
+      },
+      "test_accuracy": {
+        "mean": 0.9463459849357605,
+        "sample_sd": 0.002447489520771649
+      },
+      "cached_test_seconds": {
+        "mean": 0.019404678000038682,
+        "sample_sd": 0.005558128132728171
+      },
+      "cached_test_samples_per_second": {
+        "mean": 58453.23937210041,
+        "sample_sd": 14376.869985194124
+      }
+    }
+  },
+  "paired": {
+    "concat_vs_best_unimodal": {
+      "by_seed": [
+        {
+          "seed": 69420,
+          "macro_f1_delta": 0.037702941427460224
+        },
+        {
+          "seed": 67,
+          "macro_f1_delta": 0.035391724261253366
+        },
+        {
+          "seed": 69,
+          "macro_f1_delta": 0.03767362595125068
+        }
+      ],
+      "left": "concat",
+      "right": "image-only",
+      "mean_delta": 0.03692276387998809,
+      "sample_sd": 0.001326000220545937
+    },
+    "product_vs_concat": {
+      "by_seed": [
+        {
+          "seed": 69420,
+          "macro_f1_delta": 0.012055293401557754
+        },
+        {
+          "seed": 67,
+          "macro_f1_delta": 0.0008258038934948475
+        },
+        {
+          "seed": 69,
+          "macro_f1_delta": 0.01195200250239592
+        }
+      ],
+      "left": "product",
+      "right": "concat",
+      "mean_delta": 0.00827769993248284,
+      "sample_sd": 0.006453737923434458
+    },
+    "product_vs_mean": {
+      "by_seed": [
+        {
+          "seed": 69420,
+          "macro_f1_delta": 0.010677524384344439
+        },
+        {
+          "seed": 67,
+          "macro_f1_delta": 0.0023570047776386716
+        },
+        {
+          "seed": 69,
+          "macro_f1_delta": 0.01722206750583144
+        }
+      ],
+      "left": "product",
+      "right": "mean-ablation",
+      "mean_delta": 0.01008553222260485,
+      "sample_sd": 0.0074501921799338365
+    }
+  },
+  "encoders": {
+    "image": {
+      "model": "resnet18",
+      "weights": "IMAGENET1K_V1",
+      "weights_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+      "transform": "EXIF transpose, RGB, IMAGENET1K_V1.transforms",
+      "device": "cpu",
+      "batch_size": 32,
+      "seconds": 384.4123172000109,
+      "image_files_sha256": "a6d62a829a3ed973c19854b96a43714293fd72e72e544e061d5a64de9b5407c7",
+      "torch_version": "2.13.0+cpu",
+      "platform": "Windows AMD64"
+    },
+    "title": {
+      "model": "distilbert/distilbert-base-uncased",
+      "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+      "max_length": 64,
+      "title_policy": "masked",
+      "additional_phrases": [],
+      "mask_policy": {
+        "normalization": "NFKC and collapsed whitespace",
+        "train_support": {},
+        "masked_by_split": {
+          "train": {
+            "titles": 5052,
+            "changed": 2365
+          },
+          "validation": {
+            "titles": 1083,
+            "changed": 493
+          },
+          "test": {
+            "titles": 1081,
+            "changed": 479
+          }
+        }
+      },
+      "normalization": "NFKC and collapsed whitespace",
+      "titles_changed": 3337,
+      "transformers": "4.57.6",
+      "device": "cpu",
+      "batch_size": 32,
+      "seconds": 297.02013530000113,
+      "torch_version": "2.13.0+cpu",
+      "platform": "Windows AMD64"
+    }
+  },
+  "cached_test_timing_scope": "Held-out scoring loop with cached vectors, transfers, loss and metrics"
+}

@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "config": {
+    "batch_size": 128,
+    "epochs": 8,
+    "learning_rate": 0.001,
+    "projection": 128
+  },
+  "config_sha256": "8478cb772dc948bfa1a3ac5ec6e641f4add821c97ff487eaf0eafb29613926ab",
+  "source_sha256": {
+    "a3/__init__.py": "66cc9869678e165d1616dd2cbf697015fcc186c22e8201efc3ad0a8151adeb73",
+    "a3/analysis.py": "e4db67678e8c13584bc310960f7a62671b8d46e64455676ab67f245371126fdb",
+    "a3/cli.py": "80ec4765d7718bf31c5da64bb962aed98dad2e4d8b500e4cae0b32c5d5d7253d",
+    "a3/curation.py": "eaa9ee500592cf8acb6c5b61c3bd9add2730b9fec5f013e16695fac459d21e89",
+    "a3/data.py": "cbec5167d372c92a7da5e4ca014982b45ad153ac59aebf2c3240b3e962a564ae",
+    "a3/engine.py": "99ba94d6123a241a876cf3848f8d3e9dce5aa87ec58632c68d77b0d8c0857f31",
+    "a3/features.py": "0a6acf7c3c22e0196ca7e588ecb2a143ca885927db15bd9f223ca848b0596186",
+    "a3/fusion_suite.py": "dc3c98fb842c27719d604d3e326b7b78bc4d37a5e734f54a29288106e3bd6729",
+    "a3/model.py": "e57fe34d2630a66af3a25bab98288b0a1a4a915d45347710f28b8313ebb91ddd",
+    "a3/team_batches.py": "1491ca14a0de463cb3a70cb3edd650c7223b9e87526fa499e8a1287c8075ee3c",
+    "common/__init__.py": "e6ac429d49908586b6d4b6f9caf370d1ac526f18c1df888f1aad32f8bc418f24",
+    "common/artifacts.py": "9abe7a0e1b40a81fc6ef1c72e0bf588858cfb4f4e332632fc732154be974356c",
+    "common/config.py": "284bc2109101c445e683de1ab1a43e64759d79ce461a58a5ba3e231af7a76f2a",
+    "common/reproducibility.py": "342f3b921dc297c8ce347c47a8721a258be7cedf8c44e181ef366cd958e6b5a0"
+  },
+  "seeds": [
+    69420,
+    67,
+    69
+  ],
+  "models": [
+    "image-only",
+    "title-only",
+    "concat",
+    "product",
+    "mean-ablation"
+  ],
+  "manifest_sha256": "9742854841e0b0d1afe752dc080a990707b47ba82a109a0180b5abb90a158d1a",
+  "caches": {
+    "image": {
+      "schema": 1,
+      "modality": "image",
+      "manifest_sha256": "9742854841e0b0d1afe752dc080a990707b47ba82a109a0180b5abb90a158d1a",
+      "encoder": {
+        "model": "resnet18",
+        "weights": "IMAGENET1K_V1",
+        "weights_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+        "transform": "EXIF transpose, RGB, IMAGENET1K_V1.transforms",
+        "device": "cpu",
+        "batch_size": 32,
+        "seconds": 384.4123172000109,
+        "image_files_sha256": "a6d62a829a3ed973c19854b96a43714293fd72e72e544e061d5a64de9b5407c7",
+        "torch_version": "2.13.0+cpu",
+        "platform": "Windows AMD64"
+      },
+      "sha256": "b6747e111149dfe0b68c0b883a5151a6278e8a37d0847f4af391730be8cabbbb"
+    },
+    "title": {
+      "schema": 1,
+      "modality": "title",
+      "manifest_sha256": "9742854841e0b0d1afe752dc080a990707b47ba82a109a0180b5abb90a158d1a",
+      "encoder": {
+        "model": "distilbert/distilbert-base-uncased",
+        "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+        "max_length": 64,
+        "title_policy": "masked",
+        "additional_phrases": [],
+        "mask_policy": {
+          "normalization": "NFKC and collapsed whitespace",
+          "train_support": {},
+          "masked_by_split": {
+            "train": {
+              "titles": 5052,
+              "changed": 2365
+            },
+            "validation": {
+              "titles": 1083,
+              "changed": 493
+            },
+            "test": {
+              "titles": 1081,
+              "changed": 479
+            }
+          }
+        },
+        "normalization": "NFKC and collapsed whitespace",
+        "titles_changed": 3337,
+        "transformers": "4.57.6",
+        "device": "cpu",
+        "batch_size": 32,
+        "seconds": 297.02013530000113,
+        "torch_version": "2.13.0+cpu",
+        "platform": "Windows AMD64"
+      },
+      "sha256": "ab68abf2968d0eea57a8a946655bb125480507c224caa76db8711ce27a5e9c52"
+    }
+  }
+}
